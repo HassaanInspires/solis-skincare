@@ -1,5 +1,5 @@
 /* ==========================================================================
-   SOLIS — Shared Storefront, Ritual Profile & Bag Engine
+   SOLIS — Shared Storefront, Reviews, Ritual Profile & Bag Engine
    ========================================================================== */
 
 window.SOLIS_PRODUCTS = [
@@ -11,7 +11,12 @@ window.SOLIS_PRODUCTS = [
     refillPrice: 26,
     volume: "150 mL / 5.0 fl oz",
     ph: "pH 5.3",
+    phNum: 5.3,
+    weight: "Waterlight Gel",
+    finish: "Silky Bounce · Zero Stripping",
     pao: "12M",
+    rating: "4.9",
+    reviews: 184,
     step: "Step 01 · Cleanse (AM & PM)",
     concerns: ["Barrier Repair", "Sensitivity", "Hydration"],
     activesShort: "Colloidal Oatmeal 2% · Panthenol 1.5%",
@@ -38,7 +43,12 @@ window.SOLIS_PRODUCTS = [
     refillPrice: 38,
     volume: "30 mL / 1.0 fl oz",
     ph: "pH 5.4",
+    phNum: 5.4,
+    weight: "Silky Fluid",
+    finish: "Weightless Dew · Zero Tack",
     pao: "12M",
+    rating: "4.9",
+    reviews: 262,
     step: "Step 02 · Treat (AM & PM)",
     concerns: ["Barrier Repair", "Hydration", "Brightening"],
     activesShort: "Niacinamide 5% · Ectoin 2% · Hyaluronic Acid",
@@ -65,12 +75,17 @@ window.SOLIS_PRODUCTS = [
     refillPrice: 36,
     volume: "30 mL / 1.0 fl oz",
     ph: "pH 5.1",
+    phNum: 5.1,
+    weight: "Milky Emulsion",
+    finish: "Velvet-Milky · Zero Stinging",
     pao: "12M",
+    rating: "4.8",
+    reviews: 149,
     step: "Step 02 · Treat (PM or AM)",
     concerns: ["Redness", "Brightening", "Blemish Control"],
     activesShort: "Azelaic Acid 10% · Centella 2% · Bisabolol",
-    summary: "Lightweight emulsion that visibly reduces redness, post-blemish marks, and uneven texture.",
-    img: "assets/images/serum-dropper.jpg",
+    summary: "Lightweight milky emulsion that visibly reduces redness, post-blemish marks, and uneven texture.",
+    img: "assets/images/azelaic-drops.jpg",
     textureImg: "assets/images/botanical-macro.jpg",
     tag: "Redness Relief",
     clinical: [
@@ -92,7 +107,12 @@ window.SOLIS_PRODUCTS = [
     refillPrice: 42,
     volume: "50 mL / 1.7 fl oz",
     ph: "pH 5.5",
+    phNum: 5.5,
+    weight: "Whipped Seal",
+    finish: "Cushioned Satin · Non-Comedogenic",
     pao: "12M",
+    rating: "4.9",
+    reviews: 218,
     step: "Step 03 · Seal (AM & PM)",
     concerns: ["Barrier Repair", "Hydration", "Sensitivity"],
     activesShort: "Ceramide NP/AP/EOP 3% · Squalane 8%",
@@ -119,13 +139,18 @@ window.SOLIS_PRODUCTS = [
     refillPrice: 31,
     volume: "50 mL / 1.7 fl oz",
     ph: "pH 6.2",
+    phNum: 6.2,
+    weight: "Sheer Satin Lotion",
+    finish: "Invisible Dew · Zero White Cast",
     pao: "12M",
+    rating: "4.8",
+    reviews: 176,
     step: "Step 04 · Protect (AM)",
     concerns: ["Daily Protection", "Sensitivity", "Redness"],
     activesShort: "Non-Nano Zinc Oxide 16% · Squalane 4%",
     summary: "Sheer mineral sunscreen with zero white cast and a soft, natural-skin satin finish.",
-    img: "assets/images/barrier-cream.jpg",
-    textureImg: "assets/images/hero-ritual.jpg",
+    img: "assets/images/mineral-spf.jpg",
+    textureImg: "assets/images/botanical-macro.jpg",
     tag: "Zero White Cast",
     clinical: [
       { label: "No eye stinging or chalky residue", pct: 93 },
@@ -140,31 +165,43 @@ window.SOLIS_PRODUCTS = [
   },
   {
     id: "ritual-trio",
-    name: "The 3-Step Barrier Ritual Set",
-    category: "Ritual Sets",
+    name: "The 3-Step Discovery Trio",
+    category: "Sets",
     price: 64,
     refillPrice: 54,
-    volume: "100 mL Cleanser + 30 mL Serum + 50 mL Balm",
+    volume: "Discovery Sizes: 50 mL Cleanser + 15 mL Serum + 25 mL Balm",
     ph: "pH 5.3–5.5",
+    phNum: 5.4,
+    weight: "3-Step Travel Routine",
+    finish: "Balanced Dew · Zero Essential Oils",
     pao: "12M",
-    step: "Complete AM & PM Routine",
+    rating: "5.0",
+    reviews: 312,
+    step: "Complete 3-Step Discovery Routine",
     concerns: ["Barrier Repair", "Hydration", "Sensitivity"],
     activesShort: "Oatmeal 2% · Niacinamide 5% · Ceramides 3%",
-    summary: "Our three daily essentials bundled together to calm redness and rebuild your skin barrier.",
-    img: "assets/images/hero-ritual.jpg",
+    summary: "Discovery-size trio ($82 value) to calm redness and rebuild your skin barrier in 14 days.",
+    img: "assets/images/ritual-trio.jpg",
     textureImg: "assets/images/botanical-macro.jpg",
-    tag: "Save $18 Bundle",
+    tag: "Save $18 · Discovery Trio",
     clinical: [
       { label: "Complete 3-step routine in under 2 minutes", pct: 98 },
       { label: "Visible texture smoothness within 2 weeks", pct: 93 }
     ],
     keyActives: [
-      { name: "Calm Oat Gel Cleanser", role: "Prepares skin at pH 5.3 without stripping natural oils." },
-      { name: "Luminous Barrier Serum", role: "Delivers 5% Niacinamide and 2% Ectoin for calm resilience." },
-      { name: "Ceramide Recovery Balm", role: "Seals in hydration for 24 hours with 3% Ceramides." }
+      { name: "Calm Oat Gel Cleanser (50 mL)", role: "Prepares skin at pH 5.3 without stripping natural oils." },
+      { name: "Luminous Barrier Serum (15 mL)", role: "Delivers 5% Niacinamide and 2% Ectoin for calm resilience." },
+      { name: "Ceramide Recovery Balm (25 mL)", role: "Seals in hydration for 24 hours with 3% Ceramides." }
     ],
     inci: "Includes full INCI formulations of Calm Oat Gel Cleanser, Luminous Barrier Serum, and Ceramide Recovery Balm."
   }
+];
+
+window.SOLIS_REVIEWS = [
+  { author: "Maya R.", skin: "Rosacea-Prone", product: "Calm Tone Azelaic Drops", rating: 5, quote: "Within ten days my cheek flushing calmed down noticeably, and the milky texture sinks in with zero stinging." },
+  { author: "Hannah K.", skin: "Retinoid User", product: "Ceramide Recovery Balm", rating: 5, quote: "Stopped my tretinoin flaking completely around my chin without feeling heavy or clogging pores." },
+  { author: "Devon T.", skin: "Dry & Flaky", product: "Luminous Barrier Serum", rating: 5, quote: "Finally a niacinamide serum at 5% instead of an irritating 10%. My skin stays dewy through dry flights." },
+  { author: "Priya S.", skin: "Rosacea-Prone", product: "Daily Dew Mineral Cream SPF 40", rating: 5, quote: "Zero white cast on medium-tan skin and never irritates my eyes. Replaced my morning moisturizer." }
 ];
 
 (() => {
@@ -215,6 +252,35 @@ window.SOLIS_PRODUCTS = [
       saveJSON(PROFILE_KEY, profile);
     }
   };
+
+  const WISH_KEY = "solis_wishlist_v1";
+  window.SolisWishlist = {
+    getAll() {
+      return loadJSON(WISH_KEY, []);
+    },
+    has(id) {
+      return this.getAll().includes(id);
+    },
+    toggle(id) {
+      let list = this.getAll();
+      if (list.includes(id)) list = list.filter((x) => x !== id);
+      else list.push(id);
+      saveJSON(WISH_KEY, list);
+      syncWishlistUI();
+      return list.includes(id);
+    }
+  };
+
+  function syncWishlistUI() {
+    document.querySelectorAll("[data-wish-id]").forEach((btn) => {
+      const saved = window.SolisWishlist.has(btn.dataset.wishId);
+      btn.setAttribute("aria-pressed", String(saved));
+      btn.innerHTML = saved
+        ? '<svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" stroke="currentColor" stroke-width="1.8"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>'
+        : '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>';
+    });
+  }
+  window.syncWishlistUI = syncWishlistUI;
 
   let state = loadJSON(BAG_KEY, { items: [], promo: null });
 
@@ -314,23 +380,23 @@ window.SOLIS_PRODUCTS = [
     }
 
     if (!state.items.length) {
-      listEl.innerHTML = `<p style="color:var(--ink-taupe); padding-block:2rem; text-align:center;">Your ritual bag is empty. Explore our daily barrier formulas or take the 3-step ritual quiz.</p>`;
+      listEl.innerHTML = `<p style="color:var(--ink-muted); padding-block:2rem; text-align:center;">Your ritual bag is empty. Explore our daily barrier formulas or take the 3-step ritual quiz.</p>`;
     } else {
       listEl.innerHTML = state.items
         .map(
           (i) => `
-          <div style="display:flex; gap:0.85rem; padding-block:0.9rem; border-bottom:1px solid var(--border-stone); align-items:center;">
-            <img src="${i.img}" alt="${i.name}" width="64" height="64" style="width:64px; height:64px; border-radius:12px; object-fit:cover;">
+          <div style="display:flex; gap:0.85rem; padding-block:0.9rem; border-bottom:1px solid var(--border-hairline); align-items:center;">
+            <img src="${i.img}" alt="${i.name}" width="64" height="64" style="width:64px; height:64px; border-radius:4px; object-fit:cover;">
             <div style="flex:1; min-width:0;">
               <div style="font-weight:600; font-size:0.92rem;">${i.name}</div>
-              <div style="font-size:0.8rem; color:var(--ink-taupe);">${i.variant} · $${i.price}</div>
+              <div style="font-size:0.8rem; color:var(--ink-muted);">${i.variant} · $${i.price}</div>
               <div style="display:flex; align-items:center; gap:0.65rem; margin-top:0.45rem;">
                 <div class="qty-stepper">
                   <button type="button" class="qty-btn" data-qty-key="${i.key}" data-qty-delta="-1" aria-label="Decrease quantity">−</button>
                   <span class="t-num" style="min-width:20px; text-align:center; font-size:0.86rem;">${i.qty}</span>
                   <button type="button" class="qty-btn" data-qty-key="${i.key}" data-qty-delta="1" aria-label="Increase quantity">+</button>
                 </div>
-                <button type="button" data-remove-key="${i.key}" style="font-size:0.78rem; color:var(--ink-clay); text-decoration:underline; min-height:44px;">Remove</button>
+                <button type="button" data-remove-key="${i.key}" style="font-size:0.78rem; color:var(--ink-muted); background:none; border:none; cursor:pointer; text-decoration:underline; min-height:44px;">Remove</button>
               </div>
             </div>
             <div class="t-num" style="font-weight:700; font-size:0.92rem;">$${(i.price * i.qty).toFixed(2)}</div>
@@ -371,7 +437,17 @@ window.SOLIS_PRODUCTS = [
 
   document.addEventListener("DOMContentLoaded", () => {
     syncAuthUI();
+    syncWishlistUI();
     renderBag();
+
+    document.addEventListener("click", (e) => {
+      const wishBtn = e.target.closest("[data-wish-id]");
+      if (wishBtn) {
+        e.preventDefault();
+        e.stopPropagation();
+        window.SolisWishlist.toggle(wishBtn.dataset.wishId);
+      }
+    });
 
     document.querySelectorAll("[data-open-bag]").forEach((btn) => {
       btn.addEventListener("click", openBag);
@@ -414,15 +490,41 @@ window.SOLIS_PRODUCTS = [
       if (!input || !msgEl) return;
       const res = window.SolisStore.applyPromo(input.value);
       msgEl.style.display = "block";
-      msgEl.style.color = res.ok ? "var(--accent-sage)" : "var(--accent-amber)";
+      msgEl.style.color = res.ok ? "var(--accent-fig)" : "#B91C1C";
       msgEl.textContent = res.msg;
     });
 
-    document.querySelectorAll("[data-quick-add]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        window.SolisStore.addItem({ id: btn.dataset.quickAdd, variant: "Full Vessel", qty: 1 });
+    document.addEventListener("click", (e) => {
+      const quickBtn = e.target.closest("[data-quick-add]");
+      if (quickBtn) {
+        e.preventDefault();
+        window.SolisStore.addItem({ id: quickBtn.dataset.quickAdd, variant: "Full Vessel", qty: 1 });
         openBag();
-      });
+      }
     });
   });
+
+  window.SolisRenderProductTile = function (p) {
+    const shortStep = (p.step || "").split("·")[0].trim();
+    return `
+      <article class="product-tile">
+        <div class="product-well">
+          <a href="product.html?id=${p.id}" class="product-well-link" aria-label="View ${p.name}">
+            <img src="${p.img}" alt="${p.name}" class="product-img-primary" loading="lazy">
+            <img src="${p.textureImg || p.img}" alt="${p.name} clinical texture" class="product-img-texture" loading="lazy">
+          </a>
+          <span class="product-step-badge">${shortStep}</span>
+          <button type="button" class="product-quick-add" data-quick-add="${p.id}">Quick Add — $${p.price}</button>
+        </div>
+        <div class="product-meta">
+          <div class="product-meta-top">
+            <h3 class="product-title"><a href="product.html?id=${p.id}">${p.name}</a></h3>
+            <span class="product-price">$${p.price}</span>
+          </div>
+          <p class="product-sensory">${p.weight} · ${p.activesShort}</p>
+          <span class="clinical-spec">${p.ph} · ${p.volume.split("/")[0].trim()} · ${p.rating} ★ (${p.reviews})</span>
+        </div>
+      </article>
+    `;
+  };
 })();

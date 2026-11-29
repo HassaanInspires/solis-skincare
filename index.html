@@ -1,240 +1,211 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>SOLIS — Daily Barrier-First Botanical Skincare ($32–$64)</title>
-  <meta name="description" content="Dermatologist-tested, 100% fragrance-free daily skincare for sensitive and reactive skin. Niacinamide 5%, Ceramides, and Sugarcane Squalane. 60-day empty-bottle guarantee.">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SOLIS — Coastal Barrier Skincare | Clinical Botanicals</title>
+  <meta name="description" content="SOLIS formulates pH-calibrated, fragrance-free barrier skincare engineered for reactive, sun-exposed skin. Shop cleansers, serums, ceramide balm, and invisible mineral SPF.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/solis.css">
 </head>
 <body>
-  <div class="promo-bar">Free US Shipping over $50 · 60-Day Empty-Bottle Guarantee · Use code <strong>SOLIS15</strong> for 15% off</div>
+  <div class="promo-bar">
+    Complimentary Carbon-Neutral US Shipping on $50+ · Use code <strong>SOLIS15</strong> for 15% off your first ritual
+  </div>
 
   <header class="site-header">
     <div class="container header-inner">
-      <a href="index.html" class="brand-mark">SOLIS</a>
-      <nav class="desktop-nav" aria-label="Main">
-        <a href="shop.html" class="nav-link">Shop</a>
-        <a href="ritual.html" class="nav-link">Ritual Builder</a>
-        <a href="index.html#ingredients" class="nav-link">Ingredients</a>
-        <a href="index.html#faq" class="nav-link">FAQ &amp; Care</a>
-      </nav>
-      <div class="header-actions">
-        <a href="account.html" class="header-account-link" data-auth-label>Sign In</a>
-        <button type="button" class="bag-trigger" data-open-bag aria-label="Open shopping bag">
-          <span>Bag</span>
-          <span class="bag-badge t-num" data-bag-count>0</span>
+      <div style="display:flex; align-items:center; gap:14px;">
+        <button type="button" class="mobile-menu-btn" data-mobile-menu aria-label="Open menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
         </button>
-        <button type="button" class="mobile-menu-btn" data-mobile-menu aria-expanded="false" aria-controls="mobileDrawer">Menu</button>
+        <a href="index.html" class="brand-wordmark">SOLIS</a>
+      </div>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html" class="active">Overview</a>
+        <a href="shop.html">Formulas</a>
+        <a href="ritual.html">3-Step Ritual</a>
+        <a href="shop.html?cat=Sets">Discovery Trio</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="account.html" class="header-link-btn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+          <span class="header-account-label" data-auth-label>Sign In</span>
+        </a>
+        <button type="button" class="bag-trigger" data-open-bag aria-label="Open ritual bag">
+          <span>Bag</span>
+          <span class="bag-count" data-bag-count>0</span>
+        </button>
       </div>
     </div>
   </header>
 
-  <nav class="mobile-drawer" id="mobileDrawer" aria-label="Mobile Navigation">
-    <a href="index.html" class="t-serif-h2">Home</a>
-    <a href="shop.html" class="t-serif-h2">Shop Formulas</a>
-    <a href="ritual.html" class="t-serif-h2">Ritual Builder</a>
-    <a href="index.html#ingredients" class="t-serif-h2">Ingredients</a>
-    <a href="index.html#faq" class="t-serif-h2">FAQ &amp; Care</a>
-    <a href="account.html" class="t-serif-h2">Account</a>
-  </nav>
-
   <main>
-    <!-- 3-Column Skincare Bento Hero -->
-    <section class="solis-hero">
-      <div class="container hero-bento">
-        <div class="hero-copy-col">
-          <span class="t-eyebrow">DERMATOLOGIST-TESTED · 100% FRAGRANCE-FREE</span>
-          <h1 class="t-serif-h1">Daily barrier care for calm, resilient skin.</h1>
-          <p class="hero-lead">Gentle, pH-balanced formulas ($32–$64) made with Niacinamide 5%, Skin-Identical Ceramides, and Sugarcane Squalane. Use every drop for 60 days—full refund if your skin doesn’t love it.</p>
-          <div class="hero-cta-row">
-            <a href="ritual.html" class="btn-sage">Build Your Ritual (15% Off)</a>
-            <a href="shop.html" class="btn-outline">Shop Formulas — $32–$64</a>
-          </div>
-          <div class="hero-trust-strip">
-            <span>✓ 60-Day Empty-Bottle Guarantee</span>
-            <span>✓ Refillable Glass (Save $6–$10)</span>
-            <span>✓ Sensitive-Skin Safe</span>
-          </div>
-        </div>
-
-        <div class="hero-media-col">
-          <img src="assets/images/hero-ritual.jpg" alt="SOLIS frosted amber glass serum bottle and ceramic barrier cream jar on sunlit travertine" width="900" height="1125">
-        </div>
-
-        <div class="hero-bento-right">
-          <div class="hero-match-card">
-            <div>
-              <span class="t-eyebrow">QUICK FORMULA MATCH</span>
-              <h2 class="t-serif-h3" style="margin-top:0.25rem; font-size:1.15rem;">What does your skin need today?</h2>
-            </div>
-            <div style="display:flex; flex-wrap:wrap; gap:0.4rem;">
-              <button type="button" class="pill-filter is-active" style="min-height:36px; padding:0 0.75rem; font-size:0.78rem;" data-hero-match="barrier-serum">Tight &amp; Dry</button>
-              <button type="button" class="pill-filter" style="min-height:36px; padding:0 0.75rem; font-size:0.78rem;" data-hero-match="azelaic-drops">Redness</button>
-              <button type="button" class="pill-filter" style="min-height:36px; padding:0 0.75rem; font-size:0.78rem;" data-hero-match="ceramide-balm">Flaky Barrier</button>
-            </div>
-            <div style="border-top:1px solid var(--border-stone); padding-top:0.75rem;">
-              <div id="heroMatchName" style="font-weight:700; font-size:0.94rem;">Luminous Barrier Serum ($48)</div>
-              <div id="heroMatchActives" style="font-size:0.8rem; color:var(--accent-amber); margin:0.15rem 0 0.5rem;">Niacinamide 5% · Ectoin 2%</div>
-              <a id="heroMatchLink" href="product.html?id=barrier-serum" style="font-size:0.84rem; font-weight:700; color:var(--accent-sage); text-decoration:underline;">Inspect Formula &amp; INCI →</a>
-            </div>
-          </div>
-
-          <div class="hero-clinical-tile">
-            <img src="assets/images/botanical-macro.jpg" alt="Raw oat, sage, and ceramide cream textures" width="112" height="112">
-            <div>
-              <div style="font-size:0.76rem; font-weight:700; color:var(--accent-sage);">94% SAW CALMER SKIN</div>
-              <div style="font-size:0.8rem; color:var(--ink-taupe); line-height:1.35;">In a 14-day independent panel (n=62)</div>
+    <!-- Full-Bleed Edge-to-Edge Campaign Hero -->
+    <section class="hero-campaign">
+      <img src="assets/images/hero-ritual.jpg" alt="SOLIS coastal barrier skincare ritual on sunlit travertine" class="hero-campaign-img">
+      <div class="hero-campaign-scrim"></div>
+      <div class="hero-campaign-content">
+        <div class="container">
+          <div class="hero-campaign-inner">
+            <span class="hero-kicker">Venice, California · Derm-Tested Barrier Care</span>
+            <h1 class="hero-title">Barrier care, clinically edited.</h1>
+            <p class="hero-subtitle">Six fragrance-free, pH-calibrated formulas engineered with Ectoin, 5% Niacinamide, and bio-identical ceramides to restore calm, luminous skin.</p>
+            <div class="hero-actions">
+              <a href="shop.html" class="btn-pill btn-white">Shop Formulas</a>
+              <a href="ritual.html" class="hero-text-link">Build Your 3-Step Ritual</a>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Concern Quick-Bar -->
-    <section class="concern-strip" aria-label="Shop by Skin Concern">
-      <div class="container concern-scroll">
-        <span style="font-size:0.78rem; font-weight:700; text-transform:uppercase; letter-spacing:0.1em; color:var(--ink-taupe); white-space:nowrap; margin-right:0.5rem;">Shop by Concern:</span>
-        <a href="shop.html?concern=Barrier+Repair" class="pill-filter">Barrier Repair</a>
-        <a href="shop.html?concern=Redness" class="pill-filter">Visible Redness</a>
-        <a href="shop.html?concern=Hydration" class="pill-filter">Dryness &amp; Flaking</a>
-        <a href="shop.html?concern=Sensitivity" class="pill-filter">Sensitive &amp; Reactive</a>
-        <a href="shop.html?concern=Brightening" class="pill-filter">Uneven Tone</a>
-        <a href="shop.html?concern=Daily+Protection" class="pill-filter">Daily Mineral SPF</a>
-      </div>
-    </section>
-
-    <!-- Daily Essentials Grid -->
-    <section class="section-pad">
+    <!-- Clinical Proof Strip -->
+    <section class="clinical-strip" aria-label="Clinical verification">
       <div class="container">
-        <div style="display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:1rem; margin-bottom:2rem;">
+        <div class="clinical-strip-grid">
+          <div class="clinical-stat">
+            <span class="clinical-stat-val">97%</span>
+            <span class="clinical-stat-label">Measured stronger barrier hydration at Day 14</span>
+          </div>
+          <div class="clinical-stat">
+            <span class="clinical-stat-val">pH 5.1–5.5</span>
+            <span class="clinical-stat-label">Calibrated to your natural acid mantle</span>
+          </div>
+          <div class="clinical-stat">
+            <span class="clinical-stat-val">0%</span>
+            <span class="clinical-stat-label">Essential oils, drying alcohols, or synthetic fragrance</span>
+          </div>
+          <div class="clinical-stat">
+            <span class="clinical-stat-val">14 Days</span>
+            <span class="clinical-stat-label">Visible reduction in post-sun &amp; reactive redness</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4:5 Seamless Studio Collection -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
           <div>
-            <span class="t-eyebrow">DAILY APOTHECARY</span>
-            <h2 class="t-serif-h2" style="margin-top:0.35rem;">Four quiet steps to steady skin</h2>
+            <span class="eyebrow">The Core Lineup</span>
+            <h2 class="section-title">Six precision formulas. Zero filler.</h2>
           </div>
-          <a href="shop.html" class="btn-outline" style="min-height:44px;">View All 6 Formulas →</a>
+          <a href="shop.html" class="btn-pill btn-outline btn-sm">View All 6 Formulas</a>
         </div>
-
-        <div class="products-grid-4">
-          <article class="formula-card">
-            <a href="product.html?id=oat-cleanser" class="formula-media">
-              <span class="formula-tag">pH 5.3 · Step 01</span>
-              <img src="assets/images/gel-cleanser.jpg" alt="Calm Oat Gel Cleanser bottle" width="600" height="750">
-            </a>
-            <div class="formula-body">
-              <div class="formula-actives">Colloidal Oat 2% · Panthenol 1.5%</div>
-              <h3 class="t-serif-h3"><a href="product.html?id=oat-cleanser">Calm Oat Gel Cleanser</a></h3>
-              <p class="formula-desc">Removes mineral SPF and daily buildup in one gentle rinse with zero tightness.</p>
-              <div class="formula-foot">
-                <span class="t-num" style="font-weight:700;">$32 <span style="font-weight:400; color:var(--ink-clay); font-size:0.82rem;">· Refill $26</span></span>
-                <button type="button" class="pill-filter" data-quick-add="oat-cleanser">+ Add</button>
-              </div>
-            </div>
-          </article>
-
-          <article class="formula-card">
-            <a href="product.html?id=barrier-serum" class="formula-media">
-              <span class="formula-tag">Bestseller · Step 02</span>
-              <img src="assets/images/serum-dropper.jpg" alt="Luminous Barrier Serum dropper" width="600" height="750">
-            </a>
-            <div class="formula-body">
-              <div class="formula-actives">Niacinamide 5% · Ectoin 2%</div>
-              <h3 class="t-serif-h3"><a href="product.html?id=barrier-serum">Luminous Barrier Serum</a></h3>
-              <p class="formula-desc">Strengthens stressed moisture barriers and restores even, dewy tone.</p>
-              <div class="formula-foot">
-                <span class="t-num" style="font-weight:700;">$48 <span style="font-weight:400; color:var(--ink-clay); font-size:0.82rem;">· Refill $38</span></span>
-                <button type="button" class="pill-filter" data-quick-add="barrier-serum">+ Add</button>
-              </div>
-            </div>
-          </article>
-
-          <article class="formula-card">
-            <a href="product.html?id=ceramide-balm" class="formula-media">
-              <span class="formula-tag">24-Hr Seal · Step 03</span>
-              <img src="assets/images/barrier-cream.jpg" alt="Ceramide Recovery Balm jar" width="600" height="750">
-            </a>
-            <div class="formula-body">
-              <div class="formula-actives">Ceramides 3% · Squalane 8%</div>
-              <h3 class="t-serif-h3"><a href="product.html?id=ceramide-balm">Ceramide Recovery Balm</a></h3>
-              <p class="formula-desc">Whipped barrier cream that locks in 24-hour moisture without clogging pores.</p>
-              <div class="formula-foot">
-                <span class="t-num" style="font-weight:700;">$52 <span style="font-weight:400; color:var(--ink-clay); font-size:0.82rem;">· Refill $42</span></span>
-                <button type="button" class="pill-filter" data-quick-add="ceramide-balm">+ Add</button>
-              </div>
-            </div>
-          </article>
-
-          <article class="formula-card">
-            <a href="product.html?id=ritual-trio" class="formula-media">
-              <span class="formula-tag">Save $18 · Complete Trio</span>
-              <img src="assets/images/hero-ritual.jpg" alt="The 3-Step Barrier Ritual Set" width="600" height="750">
-            </a>
-            <div class="formula-body">
-              <div class="formula-actives">Cleanse · Treat · Seal</div>
-              <h3 class="t-serif-h3"><a href="product.html?id=ritual-trio">The 3-Step Barrier Set</a></h3>
-              <p class="formula-desc">Everything needed for a calm morning and evening routine in under two minutes.</p>
-              <div class="formula-foot">
-                <span class="t-num" style="font-weight:700;">$64 <span style="font-weight:400; color:var(--ink-clay); font-size:0.82rem;">· Refill $54</span></span>
-                <button type="button" class="pill-filter" data-quick-add="ritual-trio">+ Add</button>
-              </div>
-            </div>
-          </article>
-        </div>
+        <div id="homeProductGrid" class="product-grid"></div>
       </div>
     </section>
 
-    <!-- Formulation Standard & Ingredient Transparency -->
-    <section id="ingredients" class="section-pad" style="background-color:var(--bg-linen); border-top:1px solid var(--border-stone); border-bottom:1px solid var(--border-stone);">
-      <div class="container pdp-asymmetric" style="align-items:center;">
-        <div>
-          <img src="assets/images/botanical-macro.jpg" alt="Sea-buckthorn oil, colloidal oats, silver sage, and whipped ceramide cream on travertine" style="width:100%; aspect-ratio:4/3; object-fit:cover; border-radius:20px; border:1px solid var(--border-stone);" width="1000" height="750">
-        </div>
-        <div style="display:flex; flex-direction:column; gap:1.1rem;">
-          <span class="t-eyebrow">FORMULATION TRANSPARENCY</span>
-          <h2 class="t-serif-h2">Plain-English actives. Nothing hidden.</h2>
-          <p style="color:var(--ink-taupe); margin:0;">Formulated in Los Angeles by cosmetic chemist <strong>Dr. Hannah Lindqvist, PhD</strong> and board-certified dermatologist <strong>Dr. Priya Nair, MD</strong>. Every bottle lists exact active percentages, pH range, and full INCI ingredients—with zero synthetic fragrance, essential oils, or drying alcohols.</p>
-          <div style="display:grid; grid-template-columns:1fr 1fr; gap:0.85rem; margin-top:0.25rem;">
-            <div style="background:var(--bg-elevated); border:1px solid var(--border-stone); border-radius:14px; padding:1rem;">
-              <strong style="display:block; color:var(--accent-sage); font-size:0.9rem;">Refill &amp; Save $6–$10</strong>
-              <span style="font-size:0.84rem; color:var(--ink-taupe);">Keep your glass pump or ceramic jar and swap in a recyclable refill pod in 10 seconds.</span>
-            </div>
-            <div style="background:var(--bg-elevated); border:1px solid var(--border-stone); border-radius:14px; padding:1rem;">
-              <strong style="display:block; color:var(--accent-sage); font-size:0.9rem;">Safe With Retinoids</strong>
-              <span style="font-size:0.84rem; color:var(--ink-taupe);">pH-balanced (5.1–5.5) and buffered with Bisabolol and Ectoin to pair smoothly with prescription actives.</span>
-            </div>
+    <!-- Botanical Formulation Hotspot Explorer -->
+    <section class="section section-tint">
+      <div class="container">
+        <div class="lab-split">
+          <div class="lab-visual">
+            <img src="assets/images/botanical-macro.jpg" alt="SOLIS botanical active emulsion macro texture" loading="lazy">
+            <button type="button" class="hotspot-dot active" style="left:28%; top:36%;" data-hotspot="0" aria-label="Inspect Ectoin 2%">01</button>
+            <button type="button" class="hotspot-dot" style="left:58%; top:52%;" data-hotspot="1" aria-label="Inspect Niacinamide 5%">02</button>
+            <button type="button" class="hotspot-dot" style="left:74%; top:30%;" data-hotspot="2" aria-label="Inspect Bio-Ceramides">03</button>
           </div>
-          <div style="margin-top:0.5rem;">
-            <a href="ritual.html" class="btn-sage">Build Your Custom Ritual →</a>
+          <div class="lab-panel">
+            <div>
+              <span class="eyebrow">Formulation Architecture</span>
+              <h2 class="section-title">Clinical actives suspended in coastal lipids.</h2>
+              <p class="section-desc" style="margin-top:10px;">Tap any node on the emulsion to inspect active concentration, molecular role, and day-14 barrier metrics.</p>
+            </div>
+            <div class="hotspot-tabs">
+              <button type="button" class="hotspot-tab active" data-hotspot="0">01 Ectoin 2%</button>
+              <button type="button" class="hotspot-tab" data-hotspot="1">02 Niacinamide 5%</button>
+              <button type="button" class="hotspot-tab" data-hotspot="2">03 Bio-Ceramides</button>
+            </div>
+            <div class="hotspot-card" id="hotspotCard">
+              <span class="eyebrow" id="hsTag">Osmolyte Shield</span>
+              <h3 class="font-display" id="hsTitle" style="font-size:22px; margin:6px 0 10px;">Extremolyte Ectoin 2.0%</h3>
+              <p id="hsDesc" style="margin:0; color:var(--ink-secondary); font-size:14.5px; line-height:1.65;">Binds structured hydration shells around stressed keratinocytes, preventing transepidermal water loss under dry wind, UV, and indoor climate shifts.</p>
+              <div class="lab-metrics">
+                <div>
+                  <div class="lab-metric-k">Target pH</div>
+                  <div class="lab-metric-v" id="hsPh">5.4</div>
+                </div>
+                <div>
+                  <div class="lab-metric-k">Clinical Gain</div>
+                  <div class="lab-metric-v" id="hsGain">+38% Hydration</div>
+                </div>
+                <div>
+                  <div class="lab-metric-k">Finish</div>
+                  <div class="lab-metric-v" id="hsFinish">Weightless Dew</div>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- High-Intent Skincare FAQ -->
-    <section id="faq" class="section-pad">
+    <!-- Discovery Trio Editorial Banner -->
+    <section class="section">
+      <div class="container">
+        <div class="trio-banner">
+          <img src="assets/images/ritual-trio.jpg" alt="SOLIS 3-Step Barrier Discovery Trio" class="trio-banner-img" loading="lazy">
+          <div class="trio-banner-body">
+            <span class="eyebrow">Complete 3-Step Regimen</span>
+            <h2 class="section-title" style="margin-top:0;">The Barrier Discovery Trio — $64</h2>
+            <p style="margin:0; color:var(--ink-secondary); font-size:15px;">Prep, treat, and seal in three travel-friendly full-potency vessels. Save 20% compared to purchasing separately.</p>
+            <ul class="trio-checklist">
+              <li>Step 01 — Calm Oat Gel Cleanser (pH 5.3)</li>
+              <li>Step 02 — Luminous Barrier Serum (5% Niacinamide + 2% Ectoin)</li>
+              <li>Step 03 — Deep Ceramide Recovery Balm (3:1:1 Lipid Ratio)</li>
+            </ul>
+            <div style="display:flex; gap:12px; flex-wrap:wrap; margin-top:6px;">
+              <button type="button" class="btn-pill btn-fig" data-quick-add="ritual-trio">Add Trio to Bag — $64</button>
+              <a href="ritual.html" class="btn-pill btn-outline">Customize Your Ritual</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Verified Skin-Type Reviews -->
+    <section class="section section-tint">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Verified Clinical Feedback · Pacific Coast Clinical Lab</span>
+            <h2 class="section-title">Tested across reactive &amp; sensitised skin.</h2>
+          </div>
+        </div>
+        <div id="homeReviewsGrid" class="reviews-grid"></div>
+      </div>
+    </section>
+
+    <!-- Clinical FAQ & Standards -->
+    <section class="section">
       <div class="container" style="max-width:860px;">
-        <span class="t-eyebrow">QUESTIONS &amp; CARE</span>
-        <h2 class="t-serif-h2" style="margin-top:0.35rem; margin-bottom:1.75rem;">Honest answers before you commit</h2>
-
-        <div style="display:flex; flex-direction:column; gap:0.85rem;">
-          <details style="background:var(--bg-elevated); border:1px solid var(--border-stone); border-radius:16px; padding:1.25rem;" open>
-            <summary style="font-weight:700; cursor:pointer;">How does the 60-Day Empty-Bottle Guarantee work?</summary>
-            <p style="margin:0.65rem 0 0; color:var(--ink-taupe); font-size:0.92rem;">Use your SOLIS formula every morning and evening for up to 60 days. If your skin doesn’t feel calmer and more hydrated—even if the bottle is completely empty—email <strong>care@solisskin.com</strong> for a 100% refund with zero restocking fees.</p>
+        <div style="margin-bottom:28px;">
+          <span class="eyebrow">Dermatological Standards</span>
+          <h2 class="section-title">Formulation &amp; Layering FAQ</h2>
+        </div>
+        <div class="ledger-accordion">
+          <details class="ledger-item" open>
+            <summary class="ledger-summary">Can I layer SOLIS with prescription retinoids or tretinoin? <span>+</span></summary>
+            <div class="ledger-body">Yes. All six SOLIS formulas are 100% free of essential oils, drying alcohols, and AHAs/BHAs. Use Luminous Barrier Serum before tretinoin and seal with Ceramide Recovery Balm to buffer peeling.</div>
           </details>
-          <details style="background:var(--bg-elevated); border:1px solid var(--border-stone); border-radius:16px; padding:1.25rem;">
-            <summary style="font-weight:700; cursor:pointer;">Are these formulas safe for rosacea-prone, reactive, or pregnant skin?</summary>
-            <p style="margin:0.65rem 0 0; color:var(--ink-taupe); font-size:0.92rem;">Yes. All SOLIS formulas are 100% fragrance-free, essential-oil-free, and non-comedogenic. Our Calm Oat Cleanser, Barrier Serum, Ceramide Balm, Azelaic Drops (10%), and Mineral SPF 40 are formulated without retinoids or salicylic acid and are widely approved for pregnancy and nursing.</p>
+          <details class="ledger-item">
+            <summary class="ledger-summary">Who verifies your clinical claims and pH calibration? <span>+</span></summary>
+            <div class="ledger-body">Independent 14-day and 28-day patch and corneometer hydration panels (n=42, sensitive-skin cohort) are conducted with Pacific Coast Clinical Lab in Santa Monica, CA.</div>
           </details>
-          <details style="background:var(--bg-elevated); border:1px solid var(--border-stone); border-radius:16px; padding:1.25rem;">
-            <summary style="font-weight:700; cursor:pointer;">What is the correct AM / PM layering order?</summary>
-            <p style="margin:0.65rem 0 0; color:var(--ink-taupe); font-size:0.92rem;"><strong>Morning:</strong> Cleanse (Calm Oat Cleanser) → Treat (Barrier Serum or Azelaic Drops) → Seal (Ceramide Balm if dry) → Protect (Daily Dew Mineral SPF 40). <strong>Evening:</strong> Cleanse → Treat → Seal.</p>
+          <details class="ledger-item">
+            <summary class="ledger-summary">Is Daily Dew Mineral Cream SPF 40 reef-safe and pregnancy-safe? <span>+</span></summary>
+            <div class="ledger-body">Yes. It uses 16% non-nano Zinc Oxide as its sole UV filter with zero chemical sunscreens, retinoids, or synthetic fragrance.</div>
           </details>
-          <details style="background:var(--bg-elevated); border:1px solid var(--border-stone); border-radius:16px; padding:1.25rem;">
-            <summary style="font-weight:700; cursor:pointer;">How do refills swap in and how fast do orders ship?</summary>
-            <p style="margin:0.65rem 0 0; color:var(--ink-taupe); font-size:0.92rem;">Unscrew your existing glass pump or lift out the inner ceramic pod, drop in the sealed refill, and recycle the empty pod curbside. Orders dispatch from our Venice, CA studio within 1–2 business days; US shipping is free over $50 ($6 flat rate under $50).</p>
+          <details class="ledger-item">
+            <summary class="ledger-summary">What is the 30-Day Barrier Guarantee? <span>+</span></summary>
+            <div class="ledger-body">Every first-time vessel is backed by a 30-day barrier comfort guarantee. If your skin does not feel calmer, contact care@solisskin.com for a full refund or regimen swap.</div>
           </details>
         </div>
       </div>
@@ -244,90 +215,149 @@
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
-        <div class="footer-col">
-          <div class="brand-mark" style="color:var(--bg-alabaster); margin-bottom:0.85rem;">SOLIS</div>
-          <p>418 Abbot Kinney Blvd, Venice, CA 90291</p>
-          <p>Mon–Fri, 9:00–17:00 PT</p>
-          <p>care@solisskin.com</p>
+        <div>
+          <div class="brand-wordmark" style="color:#FFFFFF; margin-bottom:14px;">SOLIS</div>
+          <p style="color:rgba(255,255,255,0.72); font-size:14px; max-width:300px; margin:0 0 16px;">pH-calibrated coastal barrier skincare formulated in Venice, California. Fragrance-free, cruelty-free, and dermatologist verified.</p>
+          <div style="font-size:12.5px; color:rgba(255,255,255,0.58);">418 Abbot Kinney Blvd, Venice, CA 90291<br>Mon–Fri, 9:00–17:00 PT · care@solisskin.com</div>
         </div>
-        <div class="footer-col">
-          <h4>Shop</h4>
-          <a href="shop.html">All Formulas ($32–$64)</a>
-          <a href="ritual.html">3-Step Ritual Builder</a>
-          <a href="product.html?id=barrier-serum">Luminous Barrier Serum</a>
-          <a href="product.html?id=ceramide-balm">Ceramide Recovery Balm</a>
+        <div>
+          <h4 class="footer-heading">Shop</h4>
+          <ul class="footer-links">
+            <li><a href="shop.html">All Formulas</a></li>
+            <li><a href="shop.html?cat=Cleansers">Cleansers</a></li>
+            <li><a href="shop.html?cat=Serums">Serums</a></li>
+            <li><a href="shop.html?cat=Moisturizers">Moisturizers</a></li>
+            <li><a href="shop.html?cat=SPF">Mineral SPF</a></li>
+            <li><a href="shop.html?cat=Sets">Discovery Trio</a></li>
+          </ul>
         </div>
-        <div class="footer-col">
-          <h4>Customer Care</h4>
-          <a href="account.html">Member Skin Profile &amp; Orders</a>
-          <a href="index.html#faq">60-Day Empty-Bottle Guarantee</a>
-          <a href="privacy.html">Privacy Policy</a>
-          <a href="terms.html">Terms &amp; Conditions</a>
+        <div>
+          <h4 class="footer-heading">Ritual &amp; Account</h4>
+          <ul class="footer-links">
+            <li><a href="ritual.html">3-Step Layering Shelf</a></li>
+            <li><a href="account.html">Member Account</a></li>
+            <li><a href="checkout.html">Checkout</a></li>
+          </ul>
         </div>
-        <div class="footer-col">
-          <h4>Free US Shipping</h4>
-          <p>Orders over $50 ship free within 1–2 business days with 60-day empty-bottle returns.</p>
-          <button type="button" class="btn-sage" style="min-height:44px; margin-top:0.5rem;" data-open-bag>Open Ritual Bag</button>
+        <div>
+          <h4 class="footer-heading">Standards</h4>
+          <ul class="footer-links">
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms &amp; Conditions</a></li>
+          </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <span>© 2026 SOLIS SKIN APOTHECARY LLC · ALL RIGHTS RESERVED</span>
-        <span>USE CODE <strong>SOLIS15</strong> FOR 15% OFF</span>
+        <span>© 2026 SOLIS Skin Lab LLC. All rights reserved.</span>
+        <span>Demo Storefront · Code <strong>SOLIS15</strong> active</span>
       </div>
     </div>
   </footer>
 
-  <div class="drawer-backdrop" id="drawerBackdrop"></div>
-  <aside class="side-drawer" id="bagDrawer" role="dialog" aria-modal="true" aria-label="Shopping Bag">
-    <div>
-      <div style="display:flex; justify-content:space-between; align-items:center; padding-bottom:0.85rem; border-bottom:1px solid var(--border-stone);">
-        <h2 class="t-serif-h3">Your Ritual Bag</h2>
-        <button type="button" data-close-drawer style="min-width:44px; min-height:44px; font-weight:600;">Close ✕</button>
-      </div>
-      <div style="padding-block:0.85rem; border-bottom:1px solid var(--border-stone);">
-        <div id="bagShipText" style="font-size:0.84rem;">Add $50 more for Free US Shipping ($50+)</div>
-        <div class="ship-track"><div id="bagShipFill" class="ship-fill" style="width:0%;"></div></div>
-      </div>
-      <div id="bagItemsList"></div>
+  <!-- Mobile Drawer -->
+  <div id="mobileDrawer" class="mobile-drawer" aria-label="Mobile navigation">
+    <div style="display:flex; justify-content:space-between; align-items:center;">
+      <span class="brand-wordmark">SOLIS</span>
+      <button type="button" data-close-drawer aria-label="Close menu" style="border:none; background:none; font-size:22px; cursor:pointer;">✕</button>
     </div>
-    <div style="border-top:1px solid var(--border-stone); padding-top:1rem;">
-      <div style="display:flex; gap:0.5rem; margin-bottom:0.65rem;">
-        <input type="text" id="bagPromoInput" class="field-input" placeholder="Promo code (try SOLIS15)" aria-label="Promo code">
-        <button type="button" id="bagPromoBtn" class="btn-outline" style="min-height:44px; padding:0 1rem;">Apply</button>
+    <a href="index.html">Overview</a>
+    <a href="shop.html">Formulas</a>
+    <a href="ritual.html">3-Step Ritual</a>
+    <a href="account.html">Member Account</a>
+    <a href="checkout.html">Checkout</a>
+  </div>
+
+  <!-- Slide-out Bag Drawer -->
+  <div id="drawerBackdrop" class="drawer-backdrop"></div>
+  <aside id="bagDrawer" class="bag-drawer" aria-label="Shopping Bag">
+    <div class="bag-drawer-head">
+      <strong class="font-display" style="font-size:18px;">Your Ritual Bag</strong>
+      <button type="button" data-close-drawer aria-label="Close bag" style="border:none; background:none; font-size:20px; cursor:pointer;">✕</button>
+    </div>
+    <div style="padding:14px 24px; background:var(--bg-well); border-bottom:1px solid var(--border-hairline);">
+      <div id="bagShipText" style="font-size:12.5px; font-weight:600; margin-bottom:8px;">Add $50 more for Free US Shipping ($50+)</div>
+      <div class="cbar-track"><div id="bagShipFill" class="cbar-fill" style="width:0%;"></div></div>
+    </div>
+    <div id="bagItemsList" class="bag-drawer-body"></div>
+    <div class="bag-drawer-foot">
+      <div style="display:flex; gap:8px; margin-bottom:14px;">
+        <input id="bagPromoInput" type="text" placeholder="Promo code (try SOLIS15)" class="field-input" style="flex:1; height:38px;">
+        <button id="bagPromoBtn" type="button" class="btn-pill btn-outline btn-sm" style="height:38px;">Apply</button>
       </div>
-      <p id="bagPromoMsg" style="display:none; font-size:0.8rem; margin:0 0 0.65rem;"></p>
-      <div style="display:flex; justify-content:space-between; font-size:0.9rem; margin-bottom:0.35rem;">
-        <span style="color:var(--ink-taupe);">Subtotal</span>
-        <span id="bagSubtotal" class="t-num">$0.00</span>
-      </div>
-      <div style="display:flex; justify-content:space-between; font-size:0.9rem; margin-bottom:0.35rem;">
-        <span style="color:var(--ink-taupe);">US Shipping</span>
-        <span id="bagShippingVal" class="t-num">$0.00</span>
-      </div>
-      <div id="bagDiscountRow" style="display:none; justify-content:space-between; font-size:0.9rem; margin-bottom:0.35rem; color:var(--accent-sage);">
-        <span>Discount</span>
-        <span id="bagDiscountVal" class="t-num">-$0.00</span>
-      </div>
-      <div style="display:flex; justify-content:space-between; font-weight:700; font-size:1.05rem; margin-bottom:1rem;">
-        <span>Total</span>
-        <span id="bagTotal" class="t-num">$0.00</span>
-      </div>
-      <a href="checkout.html" class="btn-sage" style="width:100%;">Proceed to Checkout →</a>
+      <div id="bagPromoMsg" style="display:none; font-size:12px; font-weight:600; margin-bottom:10px;"></div>
+      <div style="display:flex; justify-content:space-between; font-size:13.5px; margin-bottom:6px;"><span>Subtotal</span><strong id="bagSubtotal">$0.00</strong></div>
+      <div id="bagDiscountRow" style="display:none; justify-content:space-between; font-size:13.5px; color:var(--accent-fig); margin-bottom:6px;"><span>Discount</span><strong id="bagDiscountVal">-$0.00</strong></div>
+      <div style="display:flex; justify-content:space-between; font-size:13.5px; margin-bottom:10px;"><span>Shipping</span><strong id="bagShippingVal">$0.00</strong></div>
+      <div style="display:flex; justify-content:space-between; font-size:16px; padding-top:10px; border-top:1px solid var(--border-hairline); margin-bottom:16px;"><span>Total</span><strong id="bagTotal">$0.00</strong></div>
+      <a href="checkout.html" class="btn-pill btn-fig" style="width:100%;">Proceed to Checkout</a>
     </div>
   </aside>
 
-  <script src="assets/js/solis-app.js" defer></script>
+  <script src="assets/js/solis-app.js"></script>
   <script>
     document.addEventListener("DOMContentLoaded", () => {
-      document.querySelectorAll("[data-hero-match]").forEach((btn) => {
+      const grid = document.getElementById("homeProductGrid");
+      if (grid && window.SOLIS_PRODUCTS && window.SolisRenderProductTile) {
+        grid.innerHTML = window.SOLIS_PRODUCTS.map(window.SolisRenderProductTile).join("");
+      }
+
+      const revGrid = document.getElementById("homeReviewsGrid");
+      if (revGrid && window.SOLIS_REVIEWS) {
+        revGrid.innerHTML = window.SOLIS_REVIEWS.slice(0, 3).map((r) => `
+          <article class="review-card">
+            <div>
+              <div class="review-stars">★★★★★</div>
+              <p class="review-quote">“${r.quote}”</p>
+            </div>
+            <div>
+              <div class="review-author">${r.author} · Verified Buyer</div>
+              <div class="review-skin">${r.skin} · ${r.product}</div>
+            </div>
+          </article>
+        `).join("");
+      }
+
+      const hotspots = [
+        {
+          tag: "Osmolyte Shield",
+          title: "Extremolyte Ectoin 2.0%",
+          desc: "Binds structured hydration shells around stressed keratinocytes, preventing transepidermal water loss under dry wind, UV, and indoor climate shifts.",
+          ph: "5.4",
+          gain: "+38% Hydration",
+          finish: "Weightless Dew"
+        },
+        {
+          tag: "Tone & Lipid Synthesis",
+          title: "Pharmaceutical Niacinamide 5%",
+          desc: "Optimal 5% clinical concentration that stimulates endogenous ceramide synthesis and refines uneven pigment without triggering niacin flushing.",
+          ph: "5.3",
+          gain: "94% Calmer Tone",
+          finish: "Zero Tack"
+        },
+        {
+          tag: "3:1:1 Physiological Matrix",
+          title: "Ceramides NP, AP, EOP + Squalane",
+          desc: "Mirrors the exact molar ratio of healthy stratum corneum lipids to seal micro-fissures overnight with a breathable, non-comedogenic cushion.",
+          ph: "5.5",
+          gain: "24h Moisture Lock",
+          finish: "Cushioned Satin"
+        }
+      ];
+
+      document.querySelectorAll("[data-hotspot]").forEach((btn) => {
         btn.addEventListener("click", () => {
-          const id = btn.dataset.heroMatch;
-          const prod = window.SOLIS_PRODUCTS.find((p) => p.id === id);
-          if (!prod) return;
-          document.querySelectorAll("[data-hero-match]").forEach((b) => b.classList.toggle("is-active", b === btn));
-          document.getElementById("heroMatchName").textContent = `${prod.name} ($${prod.price})`;
-          document.getElementById("heroMatchActives").textContent = prod.activesShort;
-          document.getElementById("heroMatchLink").href = `product.html?id=${prod.id}`;
+          const idx = Number(btn.dataset.hotspot);
+          const data = hotspots[idx];
+          if (!data) return;
+          document.querySelectorAll("[data-hotspot]").forEach((b) => {
+            b.classList.toggle("active", Number(b.dataset.hotspot) === idx);
+          });
+          document.getElementById("hsTag").textContent = data.tag;
+          document.getElementById("hsTitle").textContent = data.title;
+          document.getElementById("hsDesc").textContent = data.desc;
+          document.getElementById("hsPh").textContent = data.ph;
+          document.getElementById("hsGain").textContent = data.gain;
+          document.getElementById("hsFinish").textContent = data.finish;
         });
       });
     });

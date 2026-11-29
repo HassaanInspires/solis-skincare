@@ -1,86 +1,83 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Shop All Formulas — SOLIS Skincare ($32–$64)</title>
-  <meta name="description" content="Filter SOLIS barrier-first skincare by category or skin concern. Fragrance-free cleansers, serums, ceramide balm, and mineral SPF with refill savings.">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulas — SOLIS Coastal Barrier Skincare</title>
+  <meta name="description" content="Shop all six pH-calibrated, fragrance-free barrier skincare formulas by SOLIS.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/solis.css">
 </head>
 <body>
-  <div class="promo-bar">Free US Shipping over $50 · 60-Day Empty-Bottle Guarantee · Use code <strong>SOLIS15</strong> for 15% off</div>
+  <div class="promo-bar">
+    Complimentary Carbon-Neutral US Shipping on $50+ · Use code <strong>SOLIS15</strong> for 15% off your first ritual
+  </div>
 
   <header class="site-header">
     <div class="container header-inner">
-      <a href="index.html" class="brand-mark">SOLIS</a>
-      <nav class="desktop-nav" aria-label="Main">
-        <a href="shop.html" class="nav-link is-active" aria-current="page">Shop</a>
-        <a href="ritual.html" class="nav-link">Ritual Builder</a>
-        <a href="index.html#ingredients" class="nav-link">Ingredients</a>
-        <a href="index.html#faq" class="nav-link">FAQ &amp; Care</a>
-      </nav>
-      <div class="header-actions">
-        <a href="account.html" class="header-account-link" data-auth-label>Sign In</a>
-        <button type="button" class="bag-trigger" data-open-bag aria-label="Open shopping bag">
-          <span>Bag</span>
-          <span class="bag-badge t-num" data-bag-count>0</span>
+      <div style="display:flex; align-items:center; gap:14px;">
+        <button type="button" class="mobile-menu-btn" data-mobile-menu aria-label="Open menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
         </button>
-        <button type="button" class="mobile-menu-btn" data-mobile-menu aria-expanded="false" aria-controls="mobileDrawer">Menu</button>
+        <a href="index.html" class="brand-wordmark">SOLIS</a>
+      </div>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html">Overview</a>
+        <a href="shop.html" class="active">Formulas</a>
+        <a href="ritual.html">3-Step Ritual</a>
+        <a href="shop.html?cat=Sets">Discovery Trio</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="account.html" class="header-link-btn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+          <span class="header-account-label" data-auth-label>Sign In</span>
+        </a>
+        <button type="button" class="bag-trigger" data-open-bag aria-label="Open ritual bag">
+          <span>Bag</span>
+          <span class="bag-count" data-bag-count>0</span>
+        </button>
       </div>
     </div>
   </header>
 
-  <nav class="mobile-drawer" id="mobileDrawer" aria-label="Mobile Navigation">
-    <a href="index.html" class="t-serif-h2">Home</a>
-    <a href="shop.html" class="t-serif-h2">Shop Formulas</a>
-    <a href="ritual.html" class="t-serif-h2">Ritual Builder</a>
-    <a href="index.html#ingredients" class="t-serif-h2">Ingredients</a>
-    <a href="index.html#faq" class="t-serif-h2">FAQ &amp; Care</a>
-    <a href="account.html" class="t-serif-h2">Account</a>
-  </nav>
-
   <main>
-    <section class="section-pad" style="padding-top:2.5rem;">
+    <section class="page-head">
       <div class="container">
-        <span class="t-eyebrow">ALL FORMULAS · $32–$64</span>
-        <div style="display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:1rem; margin-top:0.35rem; margin-bottom:1.75rem;">
-          <h1 class="t-serif-h2">Calm, pH-balanced daily essentials</h1>
-          <div style="display:flex; align-items:center; gap:0.75rem;">
-            <span id="shopResultCount" class="t-num" style="font-size:0.86rem; color:var(--ink-taupe);" aria-live="polite">6 formulas</span>
-            <select id="shopSort" class="field-input" style="width:auto; min-width:190px;" aria-label="Sort formulas">
+        <span class="eyebrow">Clinical Catalog</span>
+        <h1 class="page-title">All Barrier Formulas</h1>
+        <p class="section-desc">Fragrance-free, pH-calibrated skincare engineered for daily resilience. Hover any vessel to inspect formula texture.</p>
+      </div>
+    </section>
+
+    <section class="section-tight">
+      <div class="container">
+        <div class="shop-toolbar">
+          <div class="underline-tabs" role="tablist" aria-label="Filter by category">
+            <button type="button" class="underline-tab active" data-cat="All">All Formulas (6)</button>
+            <button type="button" class="underline-tab" data-cat="Cleansers">Cleansers</button>
+            <button type="button" class="underline-tab" data-cat="Serums">Serums</button>
+            <button type="button" class="underline-tab" data-cat="Moisturizers">Moisturizers</button>
+            <button type="button" class="underline-tab" data-cat="SPF">Mineral SPF</button>
+            <button type="button" class="underline-tab" data-cat="Sets">Sets</button>
+          </div>
+
+          <div class="shop-controls">
+            <input id="shopSearch" type="search" class="search-input" placeholder="Search active or concern..." aria-label="Search formulas">
+            <select id="shopSort" class="sort-select" aria-label="Sort formulas">
               <option value="featured">Sort: Featured</option>
               <option value="price-asc">Price: Low to High</option>
               <option value="price-desc">Price: High to Low</option>
+              <option value="ph-asc">pH: Low to High</option>
             </select>
           </div>
         </div>
 
-        <!-- Category Tabs + Concern Pills -->
-        <div style="display:flex; flex-direction:column; gap:0.85rem; padding-bottom:1.75rem; border-bottom:1px solid var(--border-stone); margin-bottom:2rem;">
-          <div class="concern-scroll" role="group" aria-label="Filter by category">
-            <button type="button" class="pill-filter is-active" data-cat="All">All Formulas</button>
-            <button type="button" class="pill-filter" data-cat="Cleansers">Cleansers</button>
-            <button type="button" class="pill-filter" data-cat="Serums">Serums</button>
-            <button type="button" class="pill-filter" data-cat="Moisturizers">Moisturizers</button>
-            <button type="button" class="pill-filter" data-cat="SPF">SPF</button>
-            <button type="button" class="pill-filter" data-cat="Ritual Sets">Ritual Sets</button>
-          </div>
-          <div class="concern-scroll" role="group" aria-label="Filter by skin concern">
-            <span style="font-size:0.8rem; font-weight:600; color:var(--ink-taupe); white-space:nowrap;">Concern:</span>
-            <button type="button" class="pill-filter is-active" data-concern="All">Any Concern</button>
-            <button type="button" class="pill-filter" data-concern="Barrier Repair">Barrier Repair</button>
-            <button type="button" class="pill-filter" data-concern="Redness">Redness</button>
-            <button type="button" class="pill-filter" data-concern="Hydration">Hydration</button>
-            <button type="button" class="pill-filter" data-concern="Sensitivity">Sensitivity</button>
-            <button type="button" class="pill-filter" data-concern="Brightening">Brightening</button>
-            <button type="button" class="pill-filter" data-concern="Daily Protection">Daily Protection</button>
-          </div>
-        </div>
-
-        <div id="shopGrid" class="products-grid-3"></div>
+        <div id="shopGrid" class="product-grid"></div>
+        <p id="shopEmpty" style="display:none; text-align:center; padding:48px 0; color:var(--ink-muted);">No formulas matched your search. Try clearing the filter or searching “Niacinamide”.</p>
       </div>
     </section>
   </main>
@@ -88,164 +85,140 @@
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
-        <div class="footer-col">
-          <div class="brand-mark" style="color:var(--bg-alabaster); margin-bottom:0.85rem;">SOLIS</div>
-          <p>418 Abbot Kinney Blvd, Venice, CA 90291</p>
-          <p>Mon–Fri, 9:00–17:00 PT</p>
-          <p>care@solisskin.com</p>
+        <div>
+          <div class="brand-wordmark" style="color:#FFFFFF; margin-bottom:14px;">SOLIS</div>
+          <p style="color:rgba(255,255,255,0.72); font-size:14px; max-width:300px; margin:0 0 16px;">pH-calibrated coastal barrier skincare formulated in Venice, California. Fragrance-free, cruelty-free, and dermatologist verified.</p>
+          <div style="font-size:12.5px; color:rgba(255,255,255,0.58);">418 Abbot Kinney Blvd, Venice, CA 90291<br>Mon–Fri, 9:00–17:00 PT · care@solisskin.com</div>
         </div>
-        <div class="footer-col">
-          <h4>Shop</h4>
-          <a href="shop.html">All Formulas ($32–$64)</a>
-          <a href="ritual.html">3-Step Ritual Builder</a>
-          <a href="product.html?id=barrier-serum">Luminous Barrier Serum</a>
-          <a href="product.html?id=ceramide-balm">Ceramide Recovery Balm</a>
+        <div>
+          <h4 class="footer-heading">Shop</h4>
+          <ul class="footer-links">
+            <li><a href="shop.html">All Formulas</a></li>
+            <li><a href="shop.html?cat=Cleansers">Cleansers</a></li>
+            <li><a href="shop.html?cat=Serums">Serums</a></li>
+            <li><a href="shop.html?cat=Moisturizers">Moisturizers</a></li>
+            <li><a href="shop.html?cat=SPF">Mineral SPF</a></li>
+            <li><a href="shop.html?cat=Sets">Discovery Trio</a></li>
+          </ul>
         </div>
-        <div class="footer-col">
-          <h4>Customer Care</h4>
-          <a href="account.html">Member Skin Profile &amp; Orders</a>
-          <a href="index.html#faq">60-Day Empty-Bottle Guarantee</a>
-          <a href="privacy.html">Privacy Policy</a>
-          <a href="terms.html">Terms &amp; Conditions</a>
+        <div>
+          <h4 class="footer-heading">Ritual &amp; Account</h4>
+          <ul class="footer-links">
+            <li><a href="ritual.html">3-Step Layering Shelf</a></li>
+            <li><a href="account.html">Member Account</a></li>
+            <li><a href="checkout.html">Checkout</a></li>
+          </ul>
         </div>
-        <div class="footer-col">
-          <h4>Free US Shipping</h4>
-          <p>Orders over $50 ship free within 1–2 business days with 60-day empty-bottle returns.</p>
-          <button type="button" class="btn-sage" style="min-height:44px; margin-top:0.5rem;" data-open-bag>Open Ritual Bag</button>
+        <div>
+          <h4 class="footer-heading">Standards</h4>
+          <ul class="footer-links">
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms &amp; Conditions</a></li>
+          </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <span>© 2026 SOLIS SKIN APOTHECARY LLC · ALL RIGHTS RESERVED</span>
-        <span>USE CODE <strong>SOLIS15</strong> FOR 15% OFF</span>
+        <span>© 2026 SOLIS Skin Lab LLC. All rights reserved.</span>
+        <span>Demo Storefront · Code <strong>SOLIS15</strong> active</span>
       </div>
     </div>
   </footer>
 
-  <div class="drawer-backdrop" id="drawerBackdrop"></div>
-  <aside class="side-drawer" id="bagDrawer" role="dialog" aria-modal="true" aria-label="Shopping Bag">
-    <div>
-      <div style="display:flex; justify-content:space-between; align-items:center; padding-bottom:0.85rem; border-bottom:1px solid var(--border-stone);">
-        <h2 class="t-serif-h3">Your Ritual Bag</h2>
-        <button type="button" data-close-drawer style="min-width:44px; min-height:44px; font-weight:600;">Close ✕</button>
-      </div>
-      <div style="padding-block:0.85rem; border-bottom:1px solid var(--border-stone);">
-        <div id="bagShipText" style="font-size:0.84rem;">Add $50 more for Free US Shipping ($50+)</div>
-        <div class="ship-track"><div id="bagShipFill" class="ship-fill" style="width:0%;"></div></div>
-      </div>
-      <div id="bagItemsList"></div>
+  <div id="mobileDrawer" class="mobile-drawer" aria-label="Mobile navigation">
+    <div style="display:flex; justify-content:space-between; align-items:center;">
+      <span class="brand-wordmark">SOLIS</span>
+      <button type="button" data-close-drawer aria-label="Close menu" style="border:none; background:none; font-size:22px; cursor:pointer;">✕</button>
     </div>
-    <div style="border-top:1px solid var(--border-stone); padding-top:1rem;">
-      <div style="display:flex; gap:0.5rem; margin-bottom:0.65rem;">
-        <input type="text" id="bagPromoInput" class="field-input" placeholder="Promo code (try SOLIS15)" aria-label="Promo code">
-        <button type="button" id="bagPromoBtn" class="btn-outline" style="min-height:44px; padding:0 1rem;">Apply</button>
+    <a href="index.html">Overview</a>
+    <a href="shop.html">Formulas</a>
+    <a href="ritual.html">3-Step Ritual</a>
+    <a href="account.html">Member Account</a>
+    <a href="checkout.html">Checkout</a>
+  </div>
+
+  <div id="drawerBackdrop" class="drawer-backdrop"></div>
+  <aside id="bagDrawer" class="bag-drawer" aria-label="Shopping Bag">
+    <div class="bag-drawer-head">
+      <strong class="font-display" style="font-size:18px;">Your Ritual Bag</strong>
+      <button type="button" data-close-drawer aria-label="Close bag" style="border:none; background:none; font-size:20px; cursor:pointer;">✕</button>
+    </div>
+    <div style="padding:14px 24px; background:var(--bg-well); border-bottom:1px solid var(--border-hairline);">
+      <div id="bagShipText" style="font-size:12.5px; font-weight:600; margin-bottom:8px;">Add $50 more for Free US Shipping ($50+)</div>
+      <div class="cbar-track"><div id="bagShipFill" class="cbar-fill" style="width:0%;"></div></div>
+    </div>
+    <div id="bagItemsList" class="bag-drawer-body"></div>
+    <div class="bag-drawer-foot">
+      <div style="display:flex; gap:8px; margin-bottom:14px;">
+        <input id="bagPromoInput" type="text" placeholder="Promo code (try SOLIS15)" class="field-input" style="flex:1; height:38px;">
+        <button id="bagPromoBtn" type="button" class="btn-pill btn-outline btn-sm" style="height:38px;">Apply</button>
       </div>
-      <p id="bagPromoMsg" style="display:none; font-size:0.8rem; margin:0 0 0.65rem;"></p>
-      <div style="display:flex; justify-content:space-between; font-size:0.9rem; margin-bottom:0.35rem;">
-        <span style="color:var(--ink-taupe);">Subtotal</span>
-        <span id="bagSubtotal" class="t-num">$0.00</span>
-      </div>
-      <div style="display:flex; justify-content:space-between; font-size:0.9rem; margin-bottom:0.35rem;">
-        <span style="color:var(--ink-taupe);">US Shipping</span>
-        <span id="bagShippingVal" class="t-num">$0.00</span>
-      </div>
-      <div id="bagDiscountRow" style="display:none; justify-content:space-between; font-size:0.9rem; margin-bottom:0.35rem; color:var(--accent-sage);">
-        <span>Discount</span>
-        <span id="bagDiscountVal" class="t-num">-$0.00</span>
-      </div>
-      <div style="display:flex; justify-content:space-between; font-weight:700; font-size:1.05rem; margin-bottom:1rem;">
-        <span>Total</span>
-        <span id="bagTotal" class="t-num">$0.00</span>
-      </div>
-      <a href="checkout.html" class="btn-sage" style="width:100%;">Proceed to Checkout →</a>
+      <div id="bagPromoMsg" style="display:none; font-size:12px; font-weight:600; margin-bottom:10px;"></div>
+      <div style="display:flex; justify-content:space-between; font-size:13.5px; margin-bottom:6px;"><span>Subtotal</span><strong id="bagSubtotal">$0.00</strong></div>
+      <div id="bagDiscountRow" style="display:none; justify-content:space-between; font-size:13.5px; color:var(--accent-fig); margin-bottom:6px;"><span>Discount</span><strong id="bagDiscountVal">-$0.00</strong></div>
+      <div style="display:flex; justify-content:space-between; font-size:13.5px; margin-bottom:10px;"><span>Shipping</span><strong id="bagShippingVal">$0.00</strong></div>
+      <div style="display:flex; justify-content:space-between; font-size:16px; padding-top:10px; border-top:1px solid var(--border-hairline); margin-bottom:16px;"><span>Total</span><strong id="bagTotal">$0.00</strong></div>
+      <a href="checkout.html" class="btn-pill btn-fig" style="width:100%;">Proceed to Checkout</a>
     </div>
   </aside>
 
-  <script src="assets/js/solis-app.js" defer></script>
+  <script src="assets/js/solis-app.js"></script>
   <script>
     document.addEventListener("DOMContentLoaded", () => {
       const params = new URLSearchParams(window.location.search);
-      let activeCat = "All";
-      let activeConcern = params.get("concern") || "All";
-      let sortMode = "featured";
+      let activeCat = params.get("cat") || "All";
+      let query = "";
+      let sortBy = "featured";
 
-      document.querySelectorAll("[data-concern]").forEach((btn) => {
-        btn.classList.toggle("is-active", btn.dataset.concern === activeConcern);
-      });
+      const grid = document.getElementById("shopGrid");
+      const empty = document.getElementById("shopEmpty");
+      const tabs = document.querySelectorAll("[data-cat]");
 
-      function renderGrid() {
-        let items = [...window.SOLIS_PRODUCTS];
-        if (activeCat !== "All") items = items.filter((p) => p.category === activeCat);
-        if (activeConcern !== "All") items = items.filter((p) => p.concerns.includes(activeConcern));
-        if (sortMode === "price-asc") items.sort((a, b) => a.price - b.price);
-        if (sortMode === "price-desc") items.sort((a, b) => b.price - a.price);
-
-        document.getElementById("shopResultCount").textContent = `${items.length} formula${items.length === 1 ? "" : "s"}`;
-        const grid = document.getElementById("shopGrid");
-        if (!items.length) {
-          grid.innerHTML = `<div style="grid-column:1/-1; background:var(--bg-linen); border:1px solid var(--border-stone); border-radius:18px; padding:2.5rem; text-align:center;">
-            <h2 class="t-serif-h3">No formulas match that exact filter</h2>
-            <p style="color:var(--ink-taupe); margin:0.5rem 0 1.25rem;">Try clearing your concern or category filter to view all 6 daily formulas.</p>
-            <button type="button" id="resetShopFilters" class="btn-sage">Clear All Filters</button>
-          </div>`;
-          document.getElementById("resetShopFilters")?.addEventListener("click", () => {
-            activeCat = "All";
-            activeConcern = "All";
-            document.querySelectorAll("[data-cat]").forEach((b) => b.classList.toggle("is-active", b.dataset.cat === "All"));
-            document.querySelectorAll("[data-concern]").forEach((b) => b.classList.toggle("is-active", b.dataset.concern === "All"));
-            renderGrid();
-          });
-          return;
-        }
-
-        grid.innerHTML = items.map((p) => `
-          <article class="formula-card">
-            <a href="product.html?id=${p.id}" class="formula-media">
-              <span class="formula-tag">${p.tag}</span>
-              <img src="${p.img}" alt="${p.name}" width="600" height="750">
-            </a>
-            <div class="formula-body">
-              <div class="formula-actives">${p.activesShort}</div>
-              <h2 class="t-serif-h3"><a href="product.html?id=${p.id}">${p.name}</a></h2>
-              <p class="formula-desc">${p.summary}</p>
-              <div style="font-size:0.78rem; color:var(--ink-clay);">${p.volume} · ${p.ph}</div>
-              <div class="formula-foot">
-                <span class="t-num" style="font-weight:700;">$${p.price} <span style="font-weight:400; color:var(--ink-clay); font-size:0.82rem;">· Refill $${p.refillPrice}</span></span>
-                <button type="button" class="pill-filter" data-shop-add="${p.id}">+ Add</button>
-              </div>
-            </div>
-          </article>
-        `).join("");
-
-        grid.querySelectorAll("[data-shop-add]").forEach((btn) => {
-          btn.addEventListener("click", () => {
-            window.SolisStore.addItem({ id: btn.dataset.shopAdd, variant: "Full Vessel", qty: 1 });
-            window.SolisUI.openBag();
-          });
-        });
+      function syncTabs() {
+        tabs.forEach((t) => t.classList.toggle("active", t.dataset.cat === activeCat));
       }
 
-      document.querySelectorAll("[data-cat]").forEach((btn) => {
-        btn.addEventListener("click", () => {
-          activeCat = btn.dataset.cat;
-          document.querySelectorAll("[data-cat]").forEach((b) => b.classList.toggle("is-active", b === btn));
-          renderGrid();
+      function render() {
+        let items = [...(window.SOLIS_PRODUCTS || [])];
+        if (activeCat !== "All") {
+          items = items.filter((p) => p.category === activeCat);
+        }
+        if (query.trim()) {
+          const q = query.trim().toLowerCase();
+          items = items.filter((p) =>
+            p.name.toLowerCase().includes(q) ||
+            p.activesShort.toLowerCase().includes(q) ||
+            p.summary.toLowerCase().includes(q) ||
+            (p.concerns || []).some((c) => c.toLowerCase().includes(q))
+          );
+        }
+        if (sortBy === "price-asc") items.sort((a, b) => a.price - b.price);
+        if (sortBy === "price-desc") items.sort((a, b) => b.price - a.price);
+        if (sortBy === "ph-asc") items.sort((a, b) => a.phNum - b.phNum);
+
+        grid.innerHTML = items.map(window.SolisRenderProductTile).join("");
+        empty.style.display = items.length ? "none" : "block";
+      }
+
+      tabs.forEach((t) => {
+        t.addEventListener("click", () => {
+          activeCat = t.dataset.cat;
+          syncTabs();
+          render();
         });
       });
 
-      document.querySelectorAll("[data-concern]").forEach((btn) => {
-        btn.addEventListener("click", () => {
-          activeConcern = btn.dataset.concern;
-          document.querySelectorAll("[data-concern]").forEach((b) => b.classList.toggle("is-active", b === btn));
-          renderGrid();
-        });
+      document.getElementById("shopSearch")?.addEventListener("input", (e) => {
+        query = e.target.value;
+        render();
       });
 
-      document.getElementById("shopSort").addEventListener("change", (e) => {
-        sortMode = e.target.value;
-        renderGrid();
+      document.getElementById("shopSort")?.addEventListener("change", (e) => {
+        sortBy = e.target.value;
+        render();
       });
 
-      renderGrid();
+      syncTabs();
+      render();
     });
   </script>
 </body>

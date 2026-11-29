@@ -1,242 +1,294 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Formula Details — SOLIS Skincare</title>
-  <meta name="description" content="Explore SOLIS active ingredients, pH balance, clinical study results, full INCI disclosure, and refill savings.">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formula Detail — SOLIS Coastal Barrier Skincare</title>
+  <meta name="description" content="Inspect clinical efficacy, pH calibration, key actives, and full INCI ingredient ledger for SOLIS barrier formulas.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/solis.css">
 </head>
 <body>
-  <div class="promo-bar">Free US Shipping over $50 · 60-Day Empty-Bottle Guarantee · Use code <strong>SOLIS15</strong> for 15% off</div>
+  <div class="promo-bar">
+    Complimentary Carbon-Neutral US Shipping on $50+ · Use code <strong>SOLIS15</strong> for 15% off your first ritual
+  </div>
 
   <header class="site-header">
     <div class="container header-inner">
-      <a href="index.html" class="brand-mark">SOLIS</a>
-      <nav class="desktop-nav" aria-label="Main">
-        <a href="shop.html" class="nav-link is-active" aria-current="page">Shop</a>
-        <a href="ritual.html" class="nav-link">Ritual Builder</a>
-        <a href="index.html#ingredients" class="nav-link">Ingredients</a>
-        <a href="index.html#faq" class="nav-link">FAQ &amp; Care</a>
-      </nav>
-      <div class="header-actions">
-        <a href="account.html" class="header-account-link" data-auth-label>Sign In</a>
-        <button type="button" class="bag-trigger" data-open-bag aria-label="Open shopping bag">
-          <span>Bag</span>
-          <span class="bag-badge t-num" data-bag-count>0</span>
+      <div style="display:flex; align-items:center; gap:14px;">
+        <button type="button" class="mobile-menu-btn" data-mobile-menu aria-label="Open menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
         </button>
-        <button type="button" class="mobile-menu-btn" data-mobile-menu aria-expanded="false" aria-controls="mobileDrawer">Menu</button>
+        <a href="index.html" class="brand-wordmark">SOLIS</a>
+      </div>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html">Overview</a>
+        <a href="shop.html" class="active">Formulas</a>
+        <a href="ritual.html">3-Step Ritual</a>
+        <a href="shop.html?cat=Sets">Discovery Trio</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="account.html" class="header-link-btn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+          <span class="header-account-label" data-auth-label>Sign In</span>
+        </a>
+        <button type="button" class="bag-trigger" data-open-bag aria-label="Open ritual bag">
+          <span>Bag</span>
+          <span class="bag-count" data-bag-count>0</span>
+        </button>
       </div>
     </div>
   </header>
 
-  <nav class="mobile-drawer" id="mobileDrawer" aria-label="Mobile Navigation">
-    <a href="index.html" class="t-serif-h2">Home</a>
-    <a href="shop.html" class="t-serif-h2">Shop Formulas</a>
-    <a href="ritual.html" class="t-serif-h2">Ritual Builder</a>
-    <a href="index.html#ingredients" class="t-serif-h2">Ingredients</a>
-    <a href="index.html#faq" class="t-serif-h2">FAQ &amp; Care</a>
-    <a href="account.html" class="t-serif-h2">Account</a>
-  </nav>
-
   <main>
-    <section class="section-pad" style="padding-top:2.25rem;">
-      <div class="container pdp-asymmetric">
-        <!-- Asymmetric Editorial Gallery -->
-        <div class="pdp-editorial-stack">
-          <img id="pdpMainImg" class="pdp-portrait-img" src="assets/images/serum-dropper.jpg" alt="SOLIS formula bottle" width="800" height="1000">
-          <div class="pdp-macro-pair">
-            <img id="pdpTexImg" src="assets/images/botanical-macro.jpg" alt="Formula texture swatch" width="600" height="450">
-            <img src="assets/images/hero-ritual.jpg" alt="Sunlit apothecary ritual" width="600" height="450">
+    <div class="container">
+      <div style="padding-top:24px; font-size:13px; color:var(--ink-muted);">
+        <a href="shop.html" style="text-decoration:underline;">Formulas</a> &nbsp;/&nbsp; <span id="pdpBreadcrumb">Formula</span>
+      </div>
+
+      <section class="pdp-layout">
+        <div class="pdp-gallery">
+          <div class="pdp-main-well">
+            <img id="pdpMainImg" src="assets/images/serum-dropper.jpg" alt="SOLIS formula vessel">
+          </div>
+          <div class="pdp-thumbs">
+            <button type="button" class="pdp-thumb active" id="thumbPrimary">
+              <img id="thumbPrimaryImg" src="assets/images/serum-dropper.jpg" alt="Primary vessel view">
+            </button>
+            <button type="button" class="pdp-thumb" id="thumbTexture">
+              <img id="thumbTextureImg" src="assets/images/botanical-macro.jpg" alt="Formula texture macro">
+            </button>
           </div>
         </div>
 
-        <!-- Ingredient-Led Buy Box -->
-        <div style="display:flex; flex-direction:column; gap:1.15rem;">
+        <div class="pdp-sticky">
           <div>
-            <span id="pdpStep" class="t-eyebrow">STEP 02 · TREAT (AM &amp; PM)</span>
-            <h1 id="pdpTitle" class="t-serif-h2" style="margin-top:0.35rem;">Luminous Barrier Serum</h1>
-            <p id="pdpMeta" style="margin:0.35rem 0 0; font-size:0.86rem; color:var(--ink-clay);">30 mL / 1.0 fl oz · pH 5.4 · PAO 12M · 100% Fragrance-Free</p>
+            <span class="eyebrow" id="pdpStep">Step 02 · Treat</span>
+            <h1 class="pdp-title" id="pdpTitle">Luminous Barrier Serum</h1>
+            <div class="clinical-spec" id="pdpSpecs" style="margin-top:8px;">pH 5.4 · 30 mL / 1.0 fl oz · PAO 12M · 4.9 ★ (262)</div>
           </div>
 
-          <p id="pdpSummary" style="margin:0; color:var(--ink-taupe); font-size:1.02rem;"></p>
+          <div class="pdp-price-row">
+            <span class="pdp-price" id="pdpPrice">$48</span>
+            <span class="clinical-spec" id="pdpTag">Bestseller</span>
+          </div>
 
-          <!-- Vessel / Refill Selector -->
+          <p id="pdpSummary" style="margin:0; color:var(--ink-secondary); font-size:15px;"></p>
+
+          <div class="pdp-sensory-box">
+            <strong>Texture &amp; Finish:</strong> <span id="pdpTextureNote">Silky Fluid · Weightless Dew, Zero Tack</span>
+          </div>
+
           <div>
-            <div style="font-size:0.82rem; font-weight:700; margin-bottom:0.5rem;">Choose Format</div>
-            <div class="vessel-grid">
-              <button type="button" class="vessel-card is-selected" data-vessel="Full Vessel" id="vesselFullBtn">
-                <div style="font-weight:700; font-size:0.92rem;">Full Glass Vessel</div>
-                <div id="vesselFullPrice" class="t-num" style="font-size:0.86rem; color:var(--ink-taupe);">$48</div>
-              </button>
-              <button type="button" class="vessel-card" data-vessel="Refill" id="vesselRefillBtn">
-                <div style="font-weight:700; font-size:0.92rem; color:var(--accent-sage);">Refill Pod (Save $<span id="refillSaveAmt">10</span>)</div>
-                <div id="vesselRefillPrice" class="t-num" style="font-size:0.86rem; color:var(--ink-taupe);">$38</div>
-              </button>
+            <div class="field-label" style="margin-bottom:8px;">Format</div>
+            <div class="pill-switch" id="variantSwitch">
+              <button type="button" class="active" data-variant="Full Vessel">Full Vessel — <span id="vFullPrice">$48</span></button>
+              <button type="button" data-variant="Refill">Refill Pod — <span id="vRefillPrice">$38</span></button>
             </div>
           </div>
 
-          <button type="button" id="pdpAddBtn" class="btn-sage" style="width:100%; min-height:52px; font-size:1rem;">Add to Ritual Bag — $48</button>
-          <div style="font-size:0.82rem; color:var(--ink-taupe); text-align:center;">
-            ✓ 60-Day Empty-Bottle Guarantee · ✓ Free US Shipping over $50
+          <div class="pdp-purchase-row">
+            <div class="qty-stepper">
+              <button type="button" id="pdpQtyMinus" aria-label="Decrease quantity">−</button>
+              <span id="pdpQtyVal">1</span>
+              <button type="button" id="pdpQtyPlus" aria-label="Increase quantity">+</button>
+            </div>
+            <button type="button" id="pdpAddBtn" class="btn-pill btn-fig" style="flex:1;">Add to Ritual Bag — $48</button>
           </div>
 
-          <!-- Key Actives Breakdown -->
-          <div style="background:var(--bg-linen); border:1px solid var(--border-stone); border-radius:18px; padding:1.25rem;">
-            <h2 class="t-serif-h3" style="margin-bottom:0.85rem;">Key Actives &amp; Why They’re Inside</h2>
-            <div id="pdpActivesList" style="display:flex; flex-direction:column; gap:0.75rem;"></div>
-          </div>
+          <div class="clinical-bars" id="pdpClinicalBars"></div>
 
-          <!-- Clinical Panel Stats -->
-          <div style="background:var(--bg-elevated); border:1px solid var(--border-stone); border-radius:18px; padding:1.25rem;">
-            <h2 class="t-serif-h3" style="margin-bottom:0.85rem;">Independent Consumer Panel</h2>
-            <div id="pdpClinicalList" style="display:flex; flex-direction:column; gap:0.85rem;"></div>
+          <div class="ledger-accordion">
+            <details class="ledger-item" open>
+              <summary class="ledger-summary">Key Actives &amp; Function <span>+</span></summary>
+              <div class="ledger-body" id="pdpActivesList"></div>
+            </details>
+            <details class="ledger-item">
+              <summary class="ledger-summary">Full INCI Ingredient Ledger <span>+</span></summary>
+              <div class="ledger-body" id="pdpInci"></div>
+            </details>
           </div>
-
-          <!-- Full INCI Disclosure -->
-          <details style="background:var(--bg-elevated); border:1px solid var(--border-stone); border-radius:16px; padding:1.15rem;">
-            <summary style="font-weight:700; cursor:pointer; font-size:0.92rem;">Full INCI Ingredient List</summary>
-            <p id="pdpInci" style="margin:0.65rem 0 0; font-size:0.86rem; color:var(--ink-taupe); line-height:1.6;"></p>
-          </details>
         </div>
-      </div>
-    </section>
+      </section>
+    </div>
   </main>
+
+  <div class="mobile-sticky-pdp">
+    <div>
+      <div id="mobPdpName" style="font-size:13px; font-weight:700;">Luminous Barrier Serum</div>
+      <div id="mobPdpPrice" style="font-size:12.5px; color:var(--ink-secondary);">$48</div>
+    </div>
+    <button type="button" id="mobPdpAddBtn" class="btn-pill btn-fig btn-sm">Add to Bag</button>
+  </div>
 
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
-        <div class="footer-col">
-          <div class="brand-mark" style="color:var(--bg-alabaster); margin-bottom:0.85rem;">SOLIS</div>
-          <p>418 Abbot Kinney Blvd, Venice, CA 90291</p>
-          <p>Mon–Fri, 9:00–17:00 PT</p>
-          <p>care@solisskin.com</p>
+        <div>
+          <div class="brand-wordmark" style="color:#FFFFFF; margin-bottom:14px;">SOLIS</div>
+          <p style="color:rgba(255,255,255,0.72); font-size:14px; max-width:300px; margin:0 0 16px;">pH-calibrated coastal barrier skincare formulated in Venice, California. Fragrance-free, cruelty-free, and dermatologist verified.</p>
+          <div style="font-size:12.5px; color:rgba(255,255,255,0.58);">418 Abbot Kinney Blvd, Venice, CA 90291<br>Mon–Fri, 9:00–17:00 PT · care@solisskin.com</div>
         </div>
-        <div class="footer-col">
-          <h4>Shop</h4>
-          <a href="shop.html">All Formulas ($32–$64)</a>
-          <a href="ritual.html">3-Step Ritual Builder</a>
-          <a href="product.html?id=barrier-serum">Luminous Barrier Serum</a>
-          <a href="product.html?id=ceramide-balm">Ceramide Recovery Balm</a>
+        <div>
+          <h4 class="footer-heading">Shop</h4>
+          <ul class="footer-links">
+            <li><a href="shop.html">All Formulas</a></li>
+            <li><a href="shop.html?cat=Cleansers">Cleansers</a></li>
+            <li><a href="shop.html?cat=Serums">Serums</a></li>
+            <li><a href="shop.html?cat=Moisturizers">Moisturizers</a></li>
+            <li><a href="shop.html?cat=SPF">Mineral SPF</a></li>
+            <li><a href="shop.html?cat=Sets">Discovery Trio</a></li>
+          </ul>
         </div>
-        <div class="footer-col">
-          <h4>Customer Care</h4>
-          <a href="account.html">Member Skin Profile &amp; Orders</a>
-          <a href="index.html#faq">60-Day Empty-Bottle Guarantee</a>
-          <a href="privacy.html">Privacy Policy</a>
-          <a href="terms.html">Terms &amp; Conditions</a>
+        <div>
+          <h4 class="footer-heading">Ritual &amp; Account</h4>
+          <ul class="footer-links">
+            <li><a href="ritual.html">3-Step Layering Shelf</a></li>
+            <li><a href="account.html">Member Account</a></li>
+            <li><a href="checkout.html">Checkout</a></li>
+          </ul>
         </div>
-        <div class="footer-col">
-          <h4>Free US Shipping</h4>
-          <p>Orders over $50 ship free within 1–2 business days with 60-day empty-bottle returns.</p>
-          <button type="button" class="btn-sage" style="min-height:44px; margin-top:0.5rem;" data-open-bag>Open Ritual Bag</button>
+        <div>
+          <h4 class="footer-heading">Standards</h4>
+          <ul class="footer-links">
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms &amp; Conditions</a></li>
+          </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <span>© 2026 SOLIS SKIN APOTHECARY LLC · ALL RIGHTS RESERVED</span>
-        <span>USE CODE <strong>SOLIS15</strong> FOR 15% OFF</span>
+        <span>© 2026 SOLIS Skin Lab LLC. All rights reserved.</span>
+        <span>Demo Storefront · Code <strong>SOLIS15</strong> active</span>
       </div>
     </div>
   </footer>
 
-  <div class="drawer-backdrop" id="drawerBackdrop"></div>
-  <aside class="side-drawer" id="bagDrawer" role="dialog" aria-modal="true" aria-label="Shopping Bag">
-    <div>
-      <div style="display:flex; justify-content:space-between; align-items:center; padding-bottom:0.85rem; border-bottom:1px solid var(--border-stone);">
-        <h2 class="t-serif-h3">Your Ritual Bag</h2>
-        <button type="button" data-close-drawer style="min-width:44px; min-height:44px; font-weight:600;">Close ✕</button>
-      </div>
-      <div style="padding-block:0.85rem; border-bottom:1px solid var(--border-stone);">
-        <div id="bagShipText" style="font-size:0.84rem;">Add $50 more for Free US Shipping ($50+)</div>
-        <div class="ship-track"><div id="bagShipFill" class="ship-fill" style="width:0%;"></div></div>
-      </div>
-      <div id="bagItemsList"></div>
+  <div id="mobileDrawer" class="mobile-drawer" aria-label="Mobile navigation">
+    <div style="display:flex; justify-content:space-between; align-items:center;">
+      <span class="brand-wordmark">SOLIS</span>
+      <button type="button" data-close-drawer aria-label="Close menu" style="border:none; background:none; font-size:22px; cursor:pointer;">✕</button>
     </div>
-    <div style="border-top:1px solid var(--border-stone); padding-top:1rem;">
-      <div style="display:flex; gap:0.5rem; margin-bottom:0.65rem;">
-        <input type="text" id="bagPromoInput" class="field-input" placeholder="Promo code (try SOLIS15)" aria-label="Promo code">
-        <button type="button" id="bagPromoBtn" class="btn-outline" style="min-height:44px; padding:0 1rem;">Apply</button>
+    <a href="index.html">Overview</a>
+    <a href="shop.html">Formulas</a>
+    <a href="ritual.html">3-Step Ritual</a>
+    <a href="account.html">Member Account</a>
+    <a href="checkout.html">Checkout</a>
+  </div>
+
+  <div id="drawerBackdrop" class="drawer-backdrop"></div>
+  <aside id="bagDrawer" class="bag-drawer" aria-label="Shopping Bag">
+    <div class="bag-drawer-head">
+      <strong class="font-display" style="font-size:18px;">Your Ritual Bag</strong>
+      <button type="button" data-close-drawer aria-label="Close bag" style="border:none; background:none; font-size:20px; cursor:pointer;">✕</button>
+    </div>
+    <div style="padding:14px 24px; background:var(--bg-well); border-bottom:1px solid var(--border-hairline);">
+      <div id="bagShipText" style="font-size:12.5px; font-weight:600; margin-bottom:8px;">Add $50 more for Free US Shipping ($50+)</div>
+      <div class="cbar-track"><div id="bagShipFill" class="cbar-fill" style="width:0%;"></div></div>
+    </div>
+    <div id="bagItemsList" class="bag-drawer-body"></div>
+    <div class="bag-drawer-foot">
+      <div style="display:flex; gap:8px; margin-bottom:14px;">
+        <input id="bagPromoInput" type="text" placeholder="Promo code (try SOLIS15)" class="field-input" style="flex:1; height:38px;">
+        <button id="bagPromoBtn" type="button" class="btn-pill btn-outline btn-sm" style="height:38px;">Apply</button>
       </div>
-      <p id="bagPromoMsg" style="display:none; font-size:0.8rem; margin:0 0 0.65rem;"></p>
-      <div style="display:flex; justify-content:space-between; font-size:0.9rem; margin-bottom:0.35rem;">
-        <span style="color:var(--ink-taupe);">Subtotal</span>
-        <span id="bagSubtotal" class="t-num">$0.00</span>
-      </div>
-      <div style="display:flex; justify-content:space-between; font-size:0.9rem; margin-bottom:0.35rem;">
-        <span style="color:var(--ink-taupe);">US Shipping</span>
-        <span id="bagShippingVal" class="t-num">$0.00</span>
-      </div>
-      <div id="bagDiscountRow" style="display:none; justify-content:space-between; font-size:0.9rem; margin-bottom:0.35rem; color:var(--accent-sage);">
-        <span>Discount</span>
-        <span id="bagDiscountVal" class="t-num">-$0.00</span>
-      </div>
-      <div style="display:flex; justify-content:space-between; font-weight:700; font-size:1.05rem; margin-bottom:1rem;">
-        <span>Total</span>
-        <span id="bagTotal" class="t-num">$0.00</span>
-      </div>
-      <a href="checkout.html" class="btn-sage" style="width:100%;">Proceed to Checkout →</a>
+      <div id="bagPromoMsg" style="display:none; font-size:12px; font-weight:600; margin-bottom:10px;"></div>
+      <div style="display:flex; justify-content:space-between; font-size:13.5px; margin-bottom:6px;"><span>Subtotal</span><strong id="bagSubtotal">$0.00</strong></div>
+      <div id="bagDiscountRow" style="display:none; justify-content:space-between; font-size:13.5px; color:var(--accent-fig); margin-bottom:6px;"><span>Discount</span><strong id="bagDiscountVal">-$0.00</strong></div>
+      <div style="display:flex; justify-content:space-between; font-size:13.5px; margin-bottom:10px;"><span>Shipping</span><strong id="bagShippingVal">$0.00</strong></div>
+      <div style="display:flex; justify-content:space-between; font-size:16px; padding-top:10px; border-top:1px solid var(--border-hairline); margin-bottom:16px;"><span>Total</span><strong id="bagTotal">$0.00</strong></div>
+      <a href="checkout.html" class="btn-pill btn-fig" style="width:100%;">Proceed to Checkout</a>
     </div>
   </aside>
 
-  <script src="assets/js/solis-app.js" defer></script>
+  <script src="assets/js/solis-app.js"></script>
   <script>
     document.addEventListener("DOMContentLoaded", () => {
-      const id = new URLSearchParams(window.location.search).get("id") || "barrier-serum";
-      const prod = window.SOLIS_PRODUCTS.find((p) => p.id === id) || window.SOLIS_PRODUCTS[1];
-      let selectedVariant = "Full Vessel";
+      const params = new URLSearchParams(window.location.search);
+      const id = params.get("id") || "barrier-serum";
+      const prod = (window.SOLIS_PRODUCTS || []).find((p) => p.id === id) || window.SOLIS_PRODUCTS[0];
+      let variant = "Full Vessel";
+      let qty = 1;
 
-      document.title = `${prod.name} — SOLIS Skincare`;
-      document.getElementById("pdpMainImg").src = prod.img;
-      document.getElementById("pdpMainImg").alt = prod.name;
-      document.getElementById("pdpTexImg").src = prod.textureImg;
-      document.getElementById("pdpStep").textContent = prod.step.toUpperCase();
+      document.title = `${prod.name} — SOLIS Coastal Barrier Skincare`;
+      document.getElementById("pdpBreadcrumb").textContent = prod.name;
+      document.getElementById("pdpStep").textContent = prod.step;
       document.getElementById("pdpTitle").textContent = prod.name;
-      document.getElementById("pdpMeta").textContent = `${prod.volume} · ${prod.ph} · PAO ${prod.pao} · 100% Fragrance-Free`;
+      document.getElementById("pdpSpecs").textContent = `${prod.ph} · ${prod.volume} · PAO ${prod.pao} · ${prod.rating} ★ (${prod.reviews})`;
+      document.getElementById("pdpTag").textContent = prod.tag;
       document.getElementById("pdpSummary").textContent = prod.summary;
-      document.getElementById("vesselFullPrice").textContent = `$${prod.price}`;
-      document.getElementById("vesselRefillPrice").textContent = `$${prod.refillPrice}`;
-      document.getElementById("refillSaveAmt").textContent = String(prod.price - prod.refillPrice);
+      document.getElementById("pdpTextureNote").textContent = `${prod.weight} · ${prod.finish || prod.activesShort}`;
+      document.getElementById("vFullPrice").textContent = `$${prod.price}`;
+      document.getElementById("vRefillPrice").textContent = `$${prod.refillPrice}`;
+      document.getElementById("mobPdpName").textContent = prod.name;
+
+      const mainImg = document.getElementById("pdpMainImg");
+      const pImg = document.getElementById("thumbPrimaryImg");
+      const tImg = document.getElementById("thumbTextureImg");
+      mainImg.src = prod.img;
+      mainImg.alt = prod.name;
+      pImg.src = prod.img;
+      tImg.src = prod.textureImg || prod.img;
+
+      document.getElementById("thumbPrimary").addEventListener("click", () => {
+        mainImg.src = prod.img;
+        document.getElementById("thumbPrimary").classList.add("active");
+        document.getElementById("thumbTexture").classList.remove("active");
+      });
+      document.getElementById("thumbTexture").addEventListener("click", () => {
+        mainImg.src = prod.textureImg || prod.img;
+        document.getElementById("thumbTexture").classList.add("active");
+        document.getElementById("thumbPrimary").classList.remove("active");
+      });
+
+      document.getElementById("pdpClinicalBars").innerHTML = (prod.clinical || []).map((c) => `
+        <div>
+          <div class="cbar-head"><span>${c.label}</span><span>${c.pct}%</span></div>
+          <div class="cbar-track"><div class="cbar-fill" style="width:${c.pct}%;"></div></div>
+        </div>
+      `).join("");
+
+      document.getElementById("pdpActivesList").innerHTML = (prod.keyActives || []).map((a) => `
+        <p style="margin:0 0 10px;"><strong>${a.name}:</strong> ${a.role}</p>
+      `).join("");
       document.getElementById("pdpInci").textContent = prod.inci;
 
-      document.getElementById("pdpActivesList").innerHTML = prod.keyActives.map((a) => `
-        <div>
-          <strong style="font-size:0.9rem; color:var(--ink-umber);">${a.name}</strong>
-          <div style="font-size:0.85rem; color:var(--ink-taupe);">${a.role}</div>
-        </div>
-      `).join("");
-
-      document.getElementById("pdpClinicalList").innerHTML = prod.clinical.map((c) => `
-        <div>
-          <div style="display:flex; justify-content:space-between; font-size:0.86rem; font-weight:600;">
-            <span>${c.label}</span>
-            <span class="t-num" style="color:var(--accent-sage);">${c.pct}%</span>
-          </div>
-          <div class="clinical-bar-track"><div class="clinical-bar-fill" style="width:${c.pct}%;"></div></div>
-        </div>
-      `).join("");
-
-      function updateBtn() {
-        const price = selectedVariant === "Refill" ? prod.refillPrice : prod.price;
-        document.getElementById("pdpAddBtn").textContent = `Add ${selectedVariant} to Bag — $${price}`;
+      function syncPrice() {
+        const unit = variant === "Refill" ? prod.refillPrice : prod.price;
+        document.getElementById("pdpPrice").textContent = `$${unit}`;
+        document.getElementById("pdpAddBtn").textContent = `Add to Ritual Bag — $${unit * qty}`;
+        document.getElementById("mobPdpPrice").textContent = `$${unit} · ${variant}`;
+        document.getElementById("pdpQtyVal").textContent = qty;
       }
 
-      document.querySelectorAll("[data-vessel]").forEach((btn) => {
+      document.querySelectorAll("#variantSwitch button").forEach((btn) => {
         btn.addEventListener("click", () => {
-          selectedVariant = btn.dataset.vessel;
-          document.querySelectorAll("[data-vessel]").forEach((b) => b.classList.toggle("is-selected", b === btn));
-          updateBtn();
+          variant = btn.dataset.variant;
+          document.querySelectorAll("#variantSwitch button").forEach((b) => b.classList.toggle("active", b === btn));
+          syncPrice();
         });
       });
 
-      document.getElementById("pdpAddBtn").addEventListener("click", () => {
-        window.SolisStore.addItem({ id: prod.id, variant: selectedVariant, qty: 1 });
-        window.SolisUI.openBag();
+      document.getElementById("pdpQtyMinus").addEventListener("click", () => {
+        qty = Math.max(1, qty - 1);
+        syncPrice();
+      });
+      document.getElementById("pdpQtyPlus").addEventListener("click", () => {
+        qty = Math.min(10, qty + 1);
+        syncPrice();
       });
 
-      updateBtn();
+      function addCurrent() {
+        window.SolisStore.addItem({ id: prod.id, variant, qty });
+        window.SolisUI.openBag();
+      }
+      document.getElementById("pdpAddBtn").addEventListener("click", addCurrent);
+      document.getElementById("mobPdpAddBtn").addEventListener("click", addCurrent);
+
+      syncPrice();
     });
   </script>
 </body>
