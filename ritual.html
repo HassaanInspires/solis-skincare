@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Interactive Ritual Builder — SOLIS Skincare</title>
+  <meta name="description" content="Build your custom AM/PM sensitive-skin routine in 3 steps and save 15% with SOLIS15.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/solis.css">
+</head>
+<body>
+  <div class="promo-bar">Free US Shipping over $50 · 60-Day Empty-Bottle Guarantee · Use code <strong>SOLIS15</strong> for 15% off</div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-mark">SOLIS</a>
+      <nav class="desktop-nav" aria-label="Main">
+        <a href="shop.html" class="nav-link">Shop</a>
+        <a href="ritual.html" class="nav-link is-active" aria-current="page">Ritual Builder</a>
+        <a href="index.html#ingredients" class="nav-link">Ingredients</a>
+        <a href="index.html#faq" class="nav-link">FAQ &amp; Care</a>
+      </nav>
+      <div class="header-actions">
+        <a href="account.html" class="header-account-link" data-auth-label>Sign In</a>
+        <button type="button" class="bag-trigger" data-open-bag aria-label="Open shopping bag">
+          <span>Bag</span>
+          <span class="bag-badge t-num" data-bag-count>0</span>
+        </button>
+        <button type="button" class="mobile-menu-btn" data-mobile-menu aria-expanded="false" aria-controls="mobileDrawer">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-drawer" id="mobileDrawer" aria-label="Mobile Navigation">
+    <a href="index.html" class="t-serif-h2">Home</a>
+    <a href="shop.html" class="t-serif-h2">Shop Formulas</a>
+    <a href="ritual.html" class="t-serif-h2">Ritual Builder</a>
+    <a href="index.html#ingredients" class="t-serif-h2">Ingredients</a>
+    <a href="index.html#faq" class="t-serif-h2">FAQ &amp; Care</a>
+    <a href="account.html" class="t-serif-h2">Account</a>
+  </nav>
+
+  <main>
+    <section class="section-pad" style="padding-top:2.5rem;">
+      <div class="container" style="max-width:960px;">
+        <span class="t-eyebrow">INTERACTIVE ROUTINE BUILDER</span>
+        <h1 class="t-serif-h2" style="margin-top:0.35rem;">Build your daily AM / PM ritual</h1>
+        <p style="color:var(--ink-taupe); max-width:56ch; margin:0.5rem 0 2rem;">Select your skin type, primary concern, and preferred time of day. We will assemble a gentle, non-conflicting routine and save it to your profile.</p>
+
+        <!-- 3-Step Selector -->
+        <div style="background:var(--bg-linen); border:1px solid var(--border-stone); border-radius:20px; padding:1.75rem; display:flex; flex-direction:column; gap:1.5rem; margin-bottom:2rem;">
+          <div>
+            <div style="font-weight:700; font-size:0.88rem; margin-bottom:0.65rem;">1. How does your skin feel most days?</div>
+            <div style="display:flex; flex-wrap:wrap; gap:0.6rem;">
+              <button type="button" class="pill-filter is-active" data-skin="Dry & Tight">Dry &amp; Tight</button>
+              <button type="button" class="pill-filter" data-skin="Sensitive & Reactive">Sensitive &amp; Reactive</button>
+              <button type="button" class="pill-filter" data-skin="Combination & Uneven">Combination &amp; Uneven</button>
+            </div>
+          </div>
+
+          <div>
+            <div style="font-weight:700; font-size:0.88rem; margin-bottom:0.65rem;">2. What is your top priority?</div>
+            <div style="display:flex; flex-wrap:wrap; gap:0.6rem;">
+              <button type="button" class="pill-filter is-active" data-goal="Barrier Repair">Barrier Repair</button>
+              <button type="button" class="pill-filter" data-goal="Calm Redness">Calm Redness</button>
+              <button type="button" class="pill-filter" data-goal="Dewy Hydration">Dewy Hydration</button>
+            </div>
+          </div>
+
+          <div>
+            <div style="font-weight:700; font-size:0.88rem; margin-bottom:0.65rem;">3. Time of Day</div>
+            <div style="display:flex; flex-wrap:wrap; gap:0.6rem;">
+              <button type="button" class="pill-filter is-active" data-tod="AM">Morning (Cleanse · Treat · Protect)</button>
+              <button type="button" class="pill-filter" data-tod="PM">Evening (Cleanse · Treat · Seal)</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dynamic Recommendation Output -->
+        <div style="background:var(--bg-elevated); border:1px solid var(--border-stone); border-radius:20px; padding:1.75rem;">
+          <div style="display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:1rem; padding-bottom:1.25rem; border-bottom:1px solid var(--border-stone); margin-bottom:1.25rem;">
+            <div>
+              <span class="t-eyebrow" id="ritualBadge">YOUR CUSTOM AM RITUAL</span>
+              <h2 class="t-serif-h3" id="ritualHeading" style="margin-top:0.25rem;">Recommended for Dry &amp; Tight Skin · Barrier Repair</h2>
+            </div>
+            <div style="text-align:right;">
+              <div style="font-size:0.82rem; color:var(--ink-clay); text-decoration:line-through;" id="ritualOrigPrice">$118.00</div>
+              <div class="t-num" style="font-size:1.35rem; font-weight:700; color:var(--accent-sage);" id="ritualBundlePrice">$100.30 (15% Off)</div>
+            </div>
+          </div>
+
+          <div id="ritualStepsGrid" class="products-grid-3" style="margin-bottom:1.5rem;"></div>
+
+          <div style="display:flex; flex-wrap:wrap; gap:0.75rem; align-items:center;">
+            <button type="button" id="addFullRitualBtn" class="btn-sage">Add Full Ritual to Bag (15% Off)</button>
+            <button type="button" id="saveSkinProfileBtn" class="btn-outline">Save to My Skin Profile</button>
+            <span id="ritualSavedMsg" style="display:none; font-size:0.86rem; font-weight:600; color:var(--accent-sage);"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="brand-mark" style="color:var(--bg-alabaster); margin-bottom:0.85rem;">SOLIS</div>
+          <p>418 Abbot Kinney Blvd, Venice, CA 90291</p>
+          <p>Mon–Fri, 9:00–17:00 PT</p>
+          <p>care@solisskin.com</p>
+        </div>
+        <div class="footer-col">
+          <h4>Shop</h4>
+          <a href="shop.html">All Formulas ($32–$64)</a>
+          <a href="ritual.html">3-Step Ritual Builder</a>
+          <a href="product.html?id=barrier-serum">Luminous Barrier Serum</a>
+          <a href="product.html?id=ceramide-balm">Ceramide Recovery Balm</a>
+        </div>
+        <div class="footer-col">
+          <h4>Customer Care</h4>
+          <a href="account.html">Member Skin Profile &amp; Orders</a>
+          <a href="index.html#faq">60-Day Empty-Bottle Guarantee</a>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms &amp; Conditions</a>
+        </div>
+        <div class="footer-col">
+          <h4>Free US Shipping</h4>
+          <p>Orders over $50 ship free within 1–2 business days with 60-day empty-bottle returns.</p>
+          <button type="button" class="btn-sage" style="min-height:44px; margin-top:0.5rem;" data-open-bag>Open Ritual Bag</button>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 SOLIS SKIN APOTHECARY LLC · ALL RIGHTS RESERVED</span>
+        <span>USE CODE <strong>SOLIS15</strong> FOR 15% OFF</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="side-drawer" id="bagDrawer" role="dialog" aria-modal="true" aria-label="Shopping Bag">
+    <div>
+      <div style="display:flex; justify-content:space-between; align-items:center; padding-bottom:0.85rem; border-bottom:1px solid var(--border-stone);">
+        <h2 class="t-serif-h3">Your Ritual Bag</h2>
+        <button type="button" data-close-drawer style="min-width:44px; min-height:44px; font-weight:600;">Close ✕</button>
+      </div>
+      <div style="padding-block:0.85rem; border-bottom:1px solid var(--border-stone);">
+        <div id="bagShipText" style="font-size:0.84rem;">Add $50 more for Free US Shipping ($50+)</div>
+        <div class="ship-track"><div id="bagShipFill" class="ship-fill" style="width:0%;"></div></div>
+      </div>
+      <div id="bagItemsList"></div>
+    </div>
+    <div style="border-top:1px solid var(--border-stone); padding-top:1rem;">
+      <div style="display:flex; gap:0.5rem; margin-bottom:0.65rem;">
+        <input type="text" id="bagPromoInput" class="field-input" placeholder="Promo code (try SOLIS15)" aria-label="Promo code">
+        <button type="button" id="bagPromoBtn" class="btn-outline" style="min-height:44px; padding:0 1rem;">Apply</button>
+      </div>
+      <p id="bagPromoMsg" style="display:none; font-size:0.8rem; margin:0 0 0.65rem;"></p>
+      <div style="display:flex; justify-content:space-between; font-size:0.9rem; margin-bottom:0.35rem;">
+        <span style="color:var(--ink-taupe);">Subtotal</span>
+        <span id="bagSubtotal" class="t-num">$0.00</span>
+      </div>
+      <div style="display:flex; justify-content:space-between; font-size:0.9rem; margin-bottom:0.35rem;">
+        <span style="color:var(--ink-taupe);">US Shipping</span>
+        <span id="bagShippingVal" class="t-num">$0.00</span>
+      </div>
+      <div id="bagDiscountRow" style="display:none; justify-content:space-between; font-size:0.9rem; margin-bottom:0.35rem; color:var(--accent-sage);">
+        <span>Discount</span>
+        <span id="bagDiscountVal" class="t-num">-$0.00</span>
+      </div>
+      <div style="display:flex; justify-content:space-between; font-weight:700; font-size:1.05rem; margin-bottom:1rem;">
+        <span>Total</span>
+        <span id="bagTotal" class="t-num">$0.00</span>
+      </div>
+      <a href="checkout.html" class="btn-sage" style="width:100%;">Proceed to Checkout →</a>
+    </div>
+  </aside>
+
+  <script src="assets/js/solis-app.js" defer></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      let skin = "Dry & Tight";
+      let goal = "Barrier Repair";
+      let tod = "AM";
+
+      function getIds() {
+        let step2 = "barrier-serum";
+        if (goal === "Calm Redness" || skin === "Sensitive & Reactive") step2 = "azelaic-drops";
+        if (skin === "Combination & Uneven" && goal === "Dewy Hydration") step2 = "barrier-serum";
+        let step3 = tod === "AM" ? "mineral-spf" : "ceramide-balm";
+        if (skin === "Dry & Tight" && tod === "AM" && goal === "Barrier Repair") step3 = "ceramide-balm";
+        return ["oat-cleanser", step2, step3];
+      }
+
+      function renderRitual() {
+        const ids = getIds();
+        const prods = ids.map((id) => window.SOLIS_PRODUCTS.find((p) => p.id === id));
+        const orig = prods.reduce((s, p) => s + p.price, 0);
+        const disc = orig * 0.85;
+
+        document.getElementById("ritualBadge").textContent = `YOUR CUSTOM ${tod} RITUAL`;
+        document.getElementById("ritualHeading").textContent = `Recommended for ${skin} Skin · ${goal}`;
+        document.getElementById("ritualOrigPrice").textContent = `$${orig.toFixed(2)}`;
+        document.getElementById("ritualBundlePrice").textContent = `$${disc.toFixed(2)} (with SOLIS15)`;
+
+        document.getElementById("ritualStepsGrid").innerHTML = prods.map((p, idx) => `
+          <div style="background:var(--bg-alabaster); border:1px solid var(--border-stone); border-radius:16px; padding:1rem; display:flex; flex-direction:column; gap:0.5rem;">
+            <img src="${p.img}" alt="${p.name}" width="320" height="220" style="width:100%; aspect-ratio:4/3; object-fit:cover; border-radius:12px;">
+            <span class="t-eyebrow">STEP 0${idx + 1}</span>
+            <h3 class="t-serif-h3" style="font-size:1.2rem;"><a href="product.html?id=${p.id}">${p.name}</a></h3>
+            <div style="font-size:0.8rem; color:var(--accent-amber); font-weight:600;">${p.activesShort}</div>
+            <div class="t-num" style="font-weight:700; margin-top:auto;">$${p.price}</div>
+          </div>
+        `).join("");
+      }
+
+      document.querySelectorAll("[data-skin]").forEach((b) => {
+        b.addEventListener("click", () => {
+          skin = b.dataset.skin;
+          document.querySelectorAll("[data-skin]").forEach((x) => x.classList.toggle("is-active", x === b));
+          renderRitual();
+        });
+      });
+
+      document.querySelectorAll("[data-goal]").forEach((b) => {
+        b.addEventListener("click", () => {
+          goal = b.dataset.goal;
+          document.querySelectorAll("[data-goal]").forEach((x) => x.classList.toggle("is-active", x === b));
+          renderRitual();
+        });
+      });
+
+      document.querySelectorAll("[data-tod]").forEach((b) => {
+        b.addEventListener("click", () => {
+          tod = b.dataset.tod;
+          document.querySelectorAll("[data-tod]").forEach((x) => x.classList.toggle("is-active", x === b));
+          renderRitual();
+        });
+      });
+
+      document.getElementById("addFullRitualBtn").addEventListener("click", () => {
+        getIds().forEach((id) => window.SolisStore.addItem({ id, variant: "Full Vessel", qty: 1 }));
+        window.SolisStore.applyPromo("SOLIS15");
+        window.SolisUI.openBag();
+      });
+
+      document.getElementById("saveSkinProfileBtn").addEventListener("click", () => {
+        window.SolisAuth.saveSkinProfile({ skin, goal, tod, steps: getIds(), updated: new Date().toISOString().split("T")[0] });
+        const msg = document.getElementById("ritualSavedMsg");
+        msg.style.display = "inline";
+        msg.textContent = "Saved to your Skin Profile (view in Account).";
+      });
+
+      renderRitual();
+    });
+  </script>
+</body>
+</html>
